@@ -2,7 +2,7 @@
   <img src="assets/spark16x.gif" width="100%" alt="Spark16x · 两盏水母提灯悬在星光下，湖面泛起涟漪">
 </p>
 
-<h1 align="center">Spark16x</h1>
+<h1 align="center">Spark16x 仅CHATGPT 6.3 ASTRA</h1>
 <p align="center"><strong>给 AI 编程助手的 Minecraft 风格像素画技能</strong><br>从一张 16×16 剪影开始，画出背包里的物品、能平铺的纹理和会动的特效。</p>
 <p align="center">
   <a href="#快速开始">快速开始</a> · <a href="#一把会游泳的茶壶">造型</a> · <a href="#一只杯子的十种材质">材质</a> · <a href="#让像素动起来">动画</a> · <a href="references/tools.md">工具手册</a>
