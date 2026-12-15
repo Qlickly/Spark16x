@@ -1,0 +1,36 @@
+{
+  "vanilla": {
+    "edition": "Java 1.21.11",
+    "namespace": "minecraft",
+    "groups": {
+      "fruit": "apple golden_apple beetroot chorus_fruit sweet_berries glow_berries carrot melon_slice",
+      "bottle": "glass_bottle honey_bottle experience_bottle dragon_breath bucket water_bucket milk_bucket lava_bucket",
+      "metal": "iron_ingot gold_ingot copper_ingot netherite_ingot diamond emerald amethyst_shard iron_nugget",
+      "device": "spyglass repeater comparator hopper minecart clock_00 compass_00 chest_minecart",
+      "long": "stick feather fishing_rod carrot_on_a_stick brush lead bone rabbit_foot",
+      "fold": "book enchanted_book writable_book paper name_tag bundle elytra phantom_membrane",
+      "light": "ender_pearl heart_of_the_sea fire_charge nautilus_shell lantern soul_lantern leather oak_boat",
+      "block": "stone cobblestone deepslate bricks oak_planks oak_log_top gold_block oak_leaves"
+    }
+  },
+  "fd": {
+    "edition": "Farmer's Delight 1.21.1-1.2.10",
+    "release_id": "EVaDSbPj",
+    "namespace": "farmersdelight",
+    "groups": {
+      "single": "cabbage cabbage_leaf chicken_cuts honey_cookie onion rice tomato wheat_dough",
+      "cut": "cake_slice cod_roll egg_sandwich ham hamburger pumpkin_pie_slice salmon_slice sweet_berry_cheesecake_slice",
+      "dish": "bacon_and_eggs baked_cod_stew beef_stew chicken_soup cooked_rice fried_rice grilled_salmon pumpkin_soup"
+    }
+  },
+  "kc": {
+    "edition": "Kaleidoscope Cookery 1.5.0 NeoForge MC 1.21.1",
+    "release_id": "v62omIkI",
+    "namespace": "kaleidoscope_cookery",
+    "groups": {
+      "single": "baozi cooked_meatball dumpling fresh_tea_leaves mantou qingtuan tea_egg tomato",
+      "cut": "cooked_cow_offal cooked_pork_belly donkey_burger fried_egg meat_pie samsa sashimi sticky_rice_cake",
+      "dish": "baozi_plate beef_noodle braised_beef braised_beef_rice_bowl braised_pork_ribs egg_fried_rice scramble_egg_with_tomatoes udon_noodle"
+    }
+  }
+}

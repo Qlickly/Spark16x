@@ -1,0 +1,30 @@
+k = #202037  接缝
+d = #14364D  玻璃暗面
+t = #187276  玻璃反射
+m = #38B79C  玻璃亮边
+l = #98EFDF  亮面
+w = #FFF7D6  花瓣和反光
+r = #853F34  陶土暗面
+o = #D17439  陶土
+g = #F8B84D  金色
+p = #FFE29B  亮花瓣
+h = #ED593F  花心
+b = #3B9557  叶影
+a = #AEDB56  叶片
+---
+.......pg.......
+......goor......
+.....tmlmtd.....
+...mlttdddttd...
+...ltdpwwddtd...
+..mldpwggwddtd..
+..lmdwghgpdtmd..
+..mtdppwpddttd..
+..tmabdbdabdtd..
+..ttdbabbbddmd..
+..dtdrrbrordtd..
+.dmpgggggggoord.
+..roogoooorrtd..
+...roootroorr...
+....rdddddkk....
+................

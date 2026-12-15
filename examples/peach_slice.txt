@@ -1,0 +1,29 @@
+d = #772840  skin shadow
+r = #C42E46  peach skin
+c = #F55748  blush
+o = #FC9454  peach
+y = #FFCB69  yellow flesh
+p = #FFE8A3  pale flesh
+w = #FFF6CF  juice
+u = #903F29  cavity
+b = #CA6233  flesh shadow
+e = #385637  leaf shadow
+g = #749E37  leaf
+l = #B3CC4B  leaf tip
+---
+................
+................
+...........ggll.
+........ooeegge.
+......oyppygee..
+.....ywwwpppyo..
+....yppppyyoyoc.
+...yppyybbuoyoc.
+..oyyyobuuoyycr.
+.oypyobbuoyoccr.
+.oyyyyyyyocccrd.
+..oooooocccrrd..
+...cccccorrdd...
+.....rrddd......
+................
+................

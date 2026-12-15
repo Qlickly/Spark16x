@@ -1,0 +1,7 @@
+{
+  "base": "../garden/sprout.txt",
+  "mask": "../garden/growth_mask.txt",
+  "frames": ["../garden/sprout.txt", "../garden/bud.txt", "../garden/bloom.txt"],
+  "animation": {"frametime": 5, "interpolate": false,
+    "frames": [{"index":0,"time":16},1,{"index":2,"time":24},1]}
+}

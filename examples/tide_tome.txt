@@ -1,0 +1,29 @@
+k = #16162B  binding
+u = #222447  indigo
+d = #343C7D  book
+v = #4D62AB  cover
+b = #93592A  brass
+g = #E89733  gold
+y = #FFDE7C  glint
+t = #18C0C0  moon
+w = #A9FFF0  magic
+p = #FFF2C1  pages
+s = #C09972  page shadow
+r = #AA2F43  ribbon
+---
+................
+.........kk.....
+.......kkgykk...
+.....kkvvddugk..
+...kkyvvtwdduk..
+.kkgvdwtwdvuygk.
+.kyvddwttduugpk.
+.kudvgvduugypsk.
+.kpkuuduygpsssk.
+.kspkuygpssrukk.
+..kspkgpsukrk...
+...kspsuk..rk...
+....kbk.........
+................
+................
+................

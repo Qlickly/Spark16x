@@ -1,0 +1,28 @@
+k = #442232  outline
+d = #74352A  shadow
+b = #965322  brass shade
+c = #AC522A  leather
+o = #D9773B  mid
+l = #FFA858  light
+g = #E5A82F  brass
+y = #FFE083  highlight
+e = #124B4B  cloth dark
+t = #288579  cloth
+h = #75C996  cloth light
+---
+................
+.....kdddk......
+....kd...dk.....
+..eehetttheee...
+.ehttehttehttd..
+.ettteeeeteeed..
+..doooloolocdk..
+..dlcoooycccdk..
+.dkccdkygkcdkd..
+.dodddkgbkddcdk.
+.dcdlloooooccck.
+.dccoodccdccddk.
+.kddcgbccgbcdk..
+...kdddddddk....
+....kkkkkkk.....
+................

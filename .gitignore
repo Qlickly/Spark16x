@@ -1,0 +1,21 @@
+# Local artwork and tool output
+/work/
+/dist/
+*.zip
+*.jar
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Local configuration and study caches
+.env
+.env.*
+.narrafork/
+.agents/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

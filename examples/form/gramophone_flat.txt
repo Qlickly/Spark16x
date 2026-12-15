@@ -1,0 +1,28 @@
+k = #211B32  唱片与机箱底影
+i = #423044  唱片反光暗面
+s = #667189  远侧反光
+u = #8BDBCA  松绿唱标
+v = #368692  铭牌
+b = #602937  铜腔深部与木缘
+r = #994032  红木
+a = #C46935  铜反射与木面
+g = #EE9D38  黄铜
+y = #FFD95F  亮棱
+w = #FFF4B5  口沿高光
+---
+.....agb........
+...aywwb........
+..awyygyb.......
+.gwyyyagb.......
+.yyyygyygarb....
+gyyyayaayygab...
+gyygygrb...ygb..
+byyab......agb..
+.bb........agb..
+....ikiiik.bab..
+..aisiuukkkagb..
+.agakkkiikagbrb.
+..brraaaaarrbb..
+..brabvvbarrab..
+..kbrrrrrrbbkk..
+...kk......kk...

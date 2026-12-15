@@ -1,0 +1,31 @@
+k = #623224  base
+b = #995028  crust shadow
+g = #D67832  toasted edge
+y = #FFC151  warm crust
+a = #FFE194  butter
+w = #FFF9D2  cream
+s = #F2C38B  cream shadow
+v = #66133C  berry shade
+r = #B4103D  jam
+c = #EF3047  berry
+p = #FF8C86  blush
+e = #226031  leaf shade
+l = #68B636  mint
+h = #C1E652  leaf tip
+---
+................
+................
+.........ehll...
+......rr.leee...
+....wcpcrveccr..
+...asccrrvcpcr..
+..ywwrrvwwrrvsg.
+.gawsswwwwswsay.
+.byyaaaassayygb.
+.bgyygygyygygbk.
+..bggbgybgbygb..
+...kbbggbggbk...
+....kkbbbbkk....
+................
+................
+................

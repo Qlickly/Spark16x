@@ -1,0 +1,28 @@
+k = #172340  深蓝眼睛
+n = #25366C  背光边
+d = #20589A  深釉
+b = #2885C2  海蓝
+c = #45B6D5  青釉
+l = #8BE5EB  柔光
+w = #F1FFEB  釉光
+h = #EBECD7  鲸腹
+a = #8EB8BF  腹部暗面
+g = #FBC45B  黄铜
+r = #AA5934  嵌边
+---
+................
+...........b...n
+......gr...lc.bd
+......rn....cbn.
+rgg.clllbd...d..
+dc..cbbbdn..cbd.
+.dc.rgggrn.bl.bd
+.nbcclccbddd..bn
+..llwlcbbbdn..dn
+..cbcccbddnbbcd.
+..lccbbdnddbdn..
+..bhhhhcbdnn....
+...ahhhhaad.....
+....daaaad......
+....nrgggn......
+................

@@ -1,0 +1,28 @@
+k = #201938  墨边与指针
+s = #443273  翼脉
+v = #6956AC  紫色后翅
+a = #168298  羽蓝
+b = #39C8C6  青绿
+c = #A3FFDE  斑纹
+r = #8F432F  铜影
+g = #DC882C  表壳
+y = #FFD05D  金边
+w = #FFFADE  象牙白盘面
+p = #F9DDA2  盘面暗侧
+---
+......gggr......
+.....gy..gr.....
+as...gr..rr...sk
+bcbs..ggyr..sbas
+acaas.gygr.sacbs
+sbccskgyygksbbak
+.sabsgywwpgsaas.
+..skgwwkwwwrks..
+....ywwkwkwr....
+..vkgwwkkwprks..
+.scagwwwwpprbak.
+.vbvksgppgrkvvs.
+..vsksggygssvs..
+..vk..krrk..sk..
+..s..........k..
+................

@@ -1,0 +1,18 @@
+X = #E6EDDF  cloth only
+---
+.....XXXX.......
+...XXXXXXXX..X..
+..XXXXXXXXXXXXX.
+.XXXXXXXXXXXXX..
+....XXXXXXXXXX..
+.....XXXXXXXXXX.
+.....XXXXXXXXXX.
+.......XXXXXXXXX
+........XXXXXXXX
+.........XXXXXXX
+.........XXXXXXX
+...........XXXX.
+............XXX.
+............XX..
+............X...
+................

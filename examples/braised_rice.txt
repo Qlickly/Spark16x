@@ -1,0 +1,33 @@
+k = #283041  foot
+b = #536D83  bowl shadow
+t = #A0C3CF  glazed porcelain
+a = #E4F2E9  rim
+u = #812F23  braised dark
+r = #BE3D21  red glaze
+o = #F2702F  roasted edge
+y = #FFB54D  oil
+l = #FFE896  oil light
+s = #BC8454  rice shadow
+i = #F4D28D  rice
+w = #FFF0C2  plump rice
+h = #FFFBDE  highlights
+e = #37582A  scallion shadow
+g = #6F9933  scallion
+p = #ADCB47  scallion tip
+---
+................
+................
+................
+..........pg....
+.....rooo.ggp...
+...rolyyoruge...
+..iworoorrrooyu.
+..whurrruoylyru.
+.awiiuuuiorruri.
+.tahwwiwwuuriwa.
+.btaaiiiwiiattb.
+..bttaaattttbb..
+...kbtttttbbk...
+.....kkkkkk.....
+................
+................

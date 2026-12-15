@@ -1,0 +1,28 @@
+k = #21162F  指针
+s = #35225A  翼缘
+v = #7553A7  后翅
+a = #0B7492  翼影
+b = #29BCBD  青绿釉
+c = #B4FFDF  亮斑
+r = #963831  暗铜
+g = #EA8033  铜
+y = #FFCA54  亮金
+w = #FFFFEB  表盘
+p = #F5D8A1  盘面暗侧
+---
+......gygr......
+.....gy..gr.....
+ss...gr..rr...sk
+scbs..rygr..sbbs
+bcabs.rygr.sbacb
+sbcbskgyygksbbak
+.sbasyywwpgrabs.
+..skywwkwwprks..
+....ywwkwwpr....
+..vkgwwkkkprsv..
+.bbagwwwwwprabv.
+.scbkrgppgrkvbs.
+..vskkgggrkksv..
+..vs..krrk..vs..
+..s..........s..
+................

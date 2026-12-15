@@ -1,0 +1,20 @@
+D = #222840
+M = #477CA5
+L = #F2EBC0
+---
+................
+...........M...D
+......LM...LM.MD
+......MD....MMD.
+MLM.MLLLMD...M..
+MM..MMMMMD..MMD.
+.MM.DMMMMD.MM.MD
+.DMMMLMMMDMD..MD
+..LLLLMMMMDD..MD
+..MMDMMMDDDMMLD.
+..LMMMMDDDDMDD..
+..MLLLLMDDDD....
+...MLLLLMMD.....
+....MMMMDD......
+....DDDDDD......
+................

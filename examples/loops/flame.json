@@ -1,0 +1,14 @@
+{
+  "base":"ember.txt",
+  "frames":[
+    [],
+    [[8,3,"o"],[7,4,"or"],[6,5,"ro."],[6,6,"oyr"],[6,7,"oyor"],[4,8,".royyo.r"],[4,9,"royyyoro"],[5,10,"oyywyyo"]],
+    [[8,2,"y"],[8,4,"."],[6,5,"o.."],[5,6,".oo."],[5,7,"royor"],[4,8,".oyyo.or"],[4,9,"roywyoor"],[4,10,"roywwyyr"],[5,11,"rywwyo"]],
+    [[7,1,"o"],[8,4,"."],[5,5,"o..."],[5,6,"ro.."],[5,7,".oor.r"],[4,8,".royoro"],[4,9,".royyyor"],[4,10,"royywyor"],[6,11,"ywwyo"]],
+    [[8,4,"."],[5,5,"...."],[5,6,"ro.."],[5,7,".ro.or"],[4,8,"..oyor.o"],[4,9,".royyoor"],[4,10,"rooywyyor"],[5,11,"oywwwy"]],
+    [[5,4,"o..."],[7,5,".."],[6,6,"..or"],[6,7,".oyo"],[4,8,".royyor.."],[4,9,"rooyyyor"],[4,10,"roywwwor"],[4,11,"vrywwyov"]],
+    [[4,3,"r"],[8,4,"."],[7,5,"..o"],[6,6,".oro"],[6,7,".oyo"],[4,8,"ro.oyyr"],[4,9,"rooyyyor"],[4,10,"vroywyor"]],
+    [[8,4,".o"],[7,5,".or"],[6,6,".ro"],[6,7,"royy"],[4,8,"r.oyyo"],[4,9,"rooyyorv"],[5,10,"oywwyo"]]
+  ],
+  "animation":{"frametime":2,"interpolate":false}
+}

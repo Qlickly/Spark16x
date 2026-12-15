@@ -1,0 +1,22 @@
+d = #165285  深水
+m = #1C6997  水面
+t = #2789B1  波肩
+l = #53C3CD  光带
+w = #BAF2E4  反光
+---
+mmmmmmmmmtttmmmm
+mmttmmmmmmmmmmmm
+mmmmmmddmmmmmmmm
+ddmmmmmmmmmmdddd
+mmmmmmmmmtttmmmm
+mtmmmmmmmmmmmmmm
+mmmmddddmmmmmmmm
+mmmmmmmmmmmmmddm
+mmmtttmmmmmmmmmm
+mmmmmmmmmmttmmmm
+mmmmmddmmmmmmmmm
+mmmmmmmmddddmmmm
+mmmmtttmmmmmmmmm
+mmmmmmmmmmmtmmmm
+mddmmmmmmmmmmmmm
+mmmmmmmddmmmmmmm

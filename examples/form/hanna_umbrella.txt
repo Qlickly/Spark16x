@@ -1,0 +1,26 @@
+b = #9C5520  brass
+g = #ED9824  gold
+y = #FFCF4B  silk trim
+w = #FFF3AF  reflection
+d = #063938  pine
+e = #036849  deep green
+c = #0A9D52  emerald
+a = #4BD549  jade
+l = #B2F76C  silk light
+---
+.....deed.......
+...dalllccd..y..
+..dlaccacccdygb.
+.yggywwyyygydg..
+....ylaceegecd..
+.....lacyglacde.
+.....ycyglacced.
+.......ylacdeecd
+.......gyacegecd
+......yg.ycegacd
+.....yg..gyagacd
+....wg.....ygad.
+.y..b.......yyd.
+wg.yg.......gd..
+yyyg........y...
+.bb.............
