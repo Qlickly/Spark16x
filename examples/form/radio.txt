@@ -1,0 +1,26 @@
+k = #231C32
+d = #54283C
+s = #8E4137
+b = #C46A3D
+t = #E49A56
+h = #FFD48C
+a = #65DBE3
+c = #237E9C
+g = #FAD46E
+---
+................
+...b............
+....b...........
+.....s..........
+......s.........
+..tggggggbbbss..
+.hgbsssbbhhhgbd.
+.tbskdksbkkkkbd.
+.tskdsdkbaackbd.
+.bsdsssdkbbbbbd.
+.bskdsdkbgbtgbd.
+.tbskdksbdsdsbd.
+.sbssssbbbbbbsk.
+..dddddddddddk..
+................
+................

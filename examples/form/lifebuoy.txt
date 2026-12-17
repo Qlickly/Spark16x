@@ -1,0 +1,28 @@
+s = #375575
+b = #69859D
+m = #87BDCB
+i = #BFE5DB
+w = #FFF3D8
+h = #FFFCEF
+r = #BA373F
+c = #ED5144
+o = #FF862F
+y = #FFBC49
+g = #CA6B2F
+---
+................
+................
+......goor......
+...swwyooyoib...
+.sbihoccccohibs.
+bmwior....roiwms
+b.yoc......oor.b
+b.oor......ocr.b
+b.oor......ocr.b
+b.ocr......ocr.b
+bmiior....roiimb
+.sbiimoccomiibs.
+...sbioccoimb...
+......crrr......
+................
+................

@@ -1,0 +1,27 @@
+B = #73372B  bronze shadow
+b = #AF5824
+g = #E49323
+y = #FFDA59
+w = #FFFCC6  glint
+d = #07363C  deep crease
+e = #00684B
+c = #109B50
+a = #52CB48
+l = #BBFA77  silk
+---
+................
+.....eeeed......
+...dggyyyggd..g.
+..gylaaacedgyy..
+.ybecaaedgywbd..
+...gdeeyydeygdd.
+....gwyacdyacgd.
+...gbglecyaceged
+......gbyacdyegd
+.......yacdyacgd
+......gbedyacegd
+.g...yb..gyecagd
+by..wb...ybdecg.
+gb.yb....g.gybB.
+.gyb........yg..
+............b...

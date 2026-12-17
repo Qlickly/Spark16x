@@ -1,0 +1,31 @@
+K = #171726
+N = #22324C
+S = #485974
+B = #73849D
+M = #A1C0D2
+I = #D0E8EB
+W = #FFFDEE
+L = #FFE6A8
+Y = #FFC553
+O = #E89038
+G = #B66432
+F = #67332A
+U = #324DA1
+A = #177CAB
+---
+..........NSN...
+........BYYOMBS.
+........YSLLYAS.
+.......OBLWWLYUN
+.......YBLWWWYUN
+.......OBYLWLYUN
+......FOMSOYOUN.
+......BNGBBSNNK.
+.....MYSGGGNN...
+....IONNSN......
+...SYOGN........
+..BYOGN.........
+.SOOGN..........
+..OSN...........
+...N............
+................

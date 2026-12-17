@@ -1,0 +1,1606 @@
+{
+  "method": "首轮匿名原大、深浅底、灰阶、轮廓对照；揭名后核实用途。主会话初审，非用户偏好。",
+  "items": [
+    {
+      "name": "beachparty:beach_umbrella",
+      "digest": "8fc5252bd817113c8713810e888b84a06654ab115dc9f969a68bf23e758fb228",
+      "grade": "专项", "tags": ["洋伞", "伞面", "遮阳伞"],
+      "observation": "顶弧与背侧暗面分开，斜杆接到伞下，左边仍有大块背景。直柄沙滩伞只借投影。",
+      "recheck": "遮住颜色，看伞下是否仍有内弧；花边、曲柄和伞骨另对照委托图。"
+    },
+    {
+      "name": "gtceu:lv_sensor",
+      "digest": "5f9e21947c8e886a8cbb6edfb1cb36c38783d545e06ffed9455f64090c75bebe",
+      "grade": "专项", "tags": ["触发器", "感应器"],
+      "observation": "小绿点偏在壳外，连接件给出方向。底部灰橙零件在原大图里靠得很近。",
+      "recheck": "只借偏置的信号位置，主体轮廓与安装面另起稿。"
+    },
+    {
+      "name": "iceandfire:stymphalian_bird_feather",
+      "digest": "750f3b734ca6f0c747a236686ed73de4878086b03384554541e1c28fc3ed5877",
+      "grade": "反例", "tags": ["羽毛", "轻盈"],
+      "observation": "针对轻羽练习，双侧近乎平行，羽管埋入深边，原大只读出硬条。",
+      "recheck": "让羽管单独伸出，减轻背侧一片的宽度，比较翻转后是否仍像棒。"
+    },
+    {
+      "name": "botania:virus_necrodermal",
+      "digest": "aa26e6f02324fcc4413b1bf8fc2b55212a4887724b1e7ebd6fbda988334ff973",
+      "grade": "专项", "tags": ["病毒", "状态图标"],
+      "observation": "弯曲的长短次形拉开与球形徽章的差异，但本色在暗底上糊在一起。",
+      "recheck": "只取外围的长短差；暗底重查中心与突起间的明度。"
+    },
+    {
+      "name": "silentgear:fluffy_feather",
+      "digest": "35c3ed06632fb6d7fcf7c38e99af29ba8dcd3a2df941f700ef95f54b4ede7578",
+      "grade": "专项", "tags": ["羽毛", "轻盈"],
+      "observation": "大小羽片分开，根部有方向感，细小的浅色边在浅底上减弱。",
+      "recheck": "只借羽片错位，白底复查梢端轮廓。"
+    },
+    {
+      "name": "meadow:camera",
+      "digest": "b17a6fa62ca4fb7c0d76b28deeaae1d19184a6bcec082c081bcaa3b80555583d",
+      "grade": "反例", "tags": ["摄像头", "监控探头"],
+      "observation": "作为壁装摄像头的对照，这台箱形相机只显出箱体，缺少指向和回折支架。",
+      "recheck": "换题为老式相机时重新评估；墙装题先区分镜口与支架。"
+    },
+    {
+      "name": "friendsandfoes:penguin_feather",
+      "digest": "10b0fa321fc4fec1adf3e46eaf1d11c4c8f18d4413336f07a2280168e18d6cc0",
+      "grade": "专项", "tags": ["羽毛", "轻盈"],
+      "observation": "细轴旁的羽枝斜向扫出，长短交替留下透空。灰底的最细枝容易消失。",
+      "recheck": "只学缺口朝向，缩成两大片和一处破边后再比较。"
+    },
+    {
+      "name": "pneumaticcraft:seismic_sensor",
+      "digest": "c156c64a17daaf4ad4ecb9e40f3491bf99667082b44a13e882ca218ab51f784b",
+      "grade": "专项", "tags": ["感应器", "触发器"],
+      "observation": "大绿窗占据上半部，底座与读数区分离。只借信息主次。",
+      "recheck": "换成贴附设备时改底面投影，避免画成掌机。"
+    },
+    {
+      "name": "alexsmobs:emu_feather",
+      "digest": "f535d833c9dfb252b64e67a63dfd9e59cecdd4954ebed61e7a830226da32c0d3",
+      "grade": "专项", "tags": ["羽毛", "羽枝"],
+      "observation": "外沿长短片偏向同一侧，羽根有宽窄差。很多一格暗线在暗底粘连。",
+      "recheck": "合并内部细线，保留外围的节奏。"
+    },
+    {
+      "name": "iceandfire:earplugs",
+      "digest": "f556958d7bc3826e1c32c63fe58f844da7c46f17feb27d26ba216ff8c35d3a23",
+      "grade": "反例", "tags": ["耳塞", "战术耳塞"],
+      "observation": "原大只见两粒小棕块。若目标是定制耳模，同名图缺少面板和内收弧口。",
+      "recheck": "先核实具体外形；换成大单件与一对错位稿比较。"
+    },
+    {
+      "name": "botania:virus_nullodermal",
+      "digest": "88fb2304142247c760dde82f8d37334e0cd4fafd2c240f5aa132e9d5f4157953",
+      "grade": "反例", "tags": ["病毒", "状态图标"],
+      "observation": "白色细枝和亮核在浅底上融为背景，色调变化掩盖不了轮廓问题。",
+      "recheck": "浅底保留连续的一段暗边，另看去色后的主次。"
+    },
+    {
+      "name": "alexsmobs:roadrunner_feather",
+      "digest": "c0cf55e7a7c38fb2024eb9b50974f9315726cb1a34128ef7d4e536319130b3f5",
+      "grade": "专项", "tags": ["羽毛", "轻盈"],
+      "observation": "尾段露出细轴，局部弯弧使羽片有方向；主体在深底缺亮面。",
+      "recheck": "换背景看根端，补一处短亮带，保留弯弧。"
+    },
+    {
+      "digest": "ee98f66b441275e64e0cb6d16e4ce338eb2f7f43b480cc436b2e1a57e4bc6064",
+      "name": "mysticalagradditions:insanium_apple",
+      "grade": "专项",
+      "tags": [],
+      "observation": "紫色果肩和梗的剪影可用，深底时暗腹偏沉。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "141343a9e0c112264278c4c6adefbf97090050fa58b1c0cadbf50e28784bd303",
+      "name": "bakery:apple_cupcake",
+      "grade": "专项",
+      "tags": [],
+      "observation": "糖霜和纸托的冷暖分层可学，先减少顶端亮点。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "30e0da582e40e0e697bf1bbda5837c875d68033438ba70a94c0162da9335567a",
+      "name": "atmospheric:orange_sorbet",
+      "grade": "专项",
+      "tags": [],
+      "observation": "看勺状圆顶与小盘的遮挡，留心缩小后是否像火。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "9ed8d5b7d5be88cbe6afab8f86e7f82b86617604a587dc97a88e641607092a98",
+      "name": "farmersdelight:rotten_tomato",
+      "grade": "反例",
+      "tags": [],
+      "observation": "去色只见混杂圆团，果蒂和果肉缺少分离的面。试画一组清楚的冠叶。",
+      "recheck": "用于辨认失败练习，按上述动作重画后换底比较。"
+    },
+    {
+      "digest": "1e1254b1f86ac2886f17a53e47a579d13805ccd6ca728179eecbba993042652f",
+      "name": "atmospheric:blood_orange",
+      "grade": "精选",
+      "tags": [
+        "果皮",
+        "圆润",
+        "橙子"
+      ],
+      "observation": "叶柄向右越过圆肩，橙红果皮的亮簇集中在左上，底弧留宽。",
+      "recheck": "去叶看底弧，再并排看扁橙和带果窝的苹果。"
+    },
+    {
+      "digest": "9e76f09d6bbabd45eebd4aae10283f00b23b5b24dec331bc19fe708692f40f59",
+      "name": "expandeddelight:lemon",
+      "grade": "专项",
+      "tags": [],
+      "observation": "柠檬用扁长弧，亮底上要加深背光侧。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "fb7899e70963a48fd210ba40c9e5f7616b9289400369757902a7b85bed971d68",
+      "name": "natures_spirit:coconut_shell",
+      "grade": "专项",
+      "tags": [],
+      "observation": "保留半壳内口与边缘厚度，颜色过近时扩大明度差。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "6e173bd62e838c0aae2c7e5e160532659d87d2bed90c9bece751cb4e40922768",
+      "name": "crabbersdelight:coconut_pudding",
+      "grade": "专项",
+      "tags": [],
+      "observation": "只看椰壳与细脚的主次，白色口沿换浅底复核。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "fd7387ac0d9ef9cd6c2854ffb860814ad9cd0d69ba48450a2c6b62a971b8bc09",
+      "name": "tide:apple_fishing_bobber",
+      "grade": "排除",
+      "tags": [],
+      "observation": "局部、叠层或单独看缺少完整对象，退出独立物品参考。",
+      "recheck": "仅在找到对应主体时重新按组合审核。"
+    },
+    {
+      "digest": "8c82d58cf3c74c21b0133bc2abfe3d48895070bc2a50fa9fc10c011b5f1a192e",
+      "name": "xercamod:beverages/apple_juice",
+      "grade": "精选",
+      "tags": [
+        "饮品",
+        "玻璃",
+        "液面"
+      ],
+      "observation": "口沿的浅蓝横弧压在暖色饮料上，杯底另有短反光。",
+      "recheck": "遮住顶部白点，确认杯唇和液面仍分层。"
+    },
+    {
+      "digest": "9512095cc5116adf3bb3556304d106a34b0a57989cf0b92bcfc61733780970f3",
+      "name": "farm_and_charm:simple_tomato_soup",
+      "grade": "专项",
+      "tags": [],
+      "observation": "盘沿宽度和热汤色面可借，暗底看握耳。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "7c5178a104bf9bd520ec0c70a70add90cc04b5c62e3ace7fafd3807a2b726ae7",
+      "name": "habitat:red_ball_cactus_flower",
+      "grade": "专项",
+      "tags": [],
+      "observation": "只学放射轮廓的长短变化，勿沿用暗红色阶。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "88d1afbbc427e441d0ea5ac9da9990b2490df44096948cb1fdf502a42823cdac",
+      "name": "collectorsreap:big_rice_ball",
+      "grade": "专项",
+      "tags": [],
+      "observation": "只学深浅断面，剪影需额外给出辨识点。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "68c503c50235dba0c96725953190b47d02c09ab7c1dc0506f1b5e3b9f6ba6f01",
+      "name": "malum:geas/oath_of_the_overkeen_eye",
+      "grade": "专项",
+      "tags": [],
+      "observation": "适合研究分离的旋转特效，单独物品另立载体。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "78c37b60bdc480db7cbe3ca52735007ccaa121e9c2d6a56af4d9eaf675ae0054",
+      "name": "gtceu:ball_extruder_mold",
+      "grade": "排除",
+      "tags": [],
+      "observation": "局部、叠层或单独看缺少完整对象，退出独立物品参考。",
+      "recheck": "仅在找到对应主体时重新按组合审核。"
+    },
+    {
+      "digest": "edd56612399a3e3475ac1eef0d29535ced752db05f20da1067fd4942c707b962",
+      "name": "crittersandcompanions:pearl",
+      "grade": "专项",
+      "tags": [],
+      "observation": "适合比较球体亮面，白底轮廓需要另起。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "22fc02a7afe208c0375bc8fad64789f81226992383b8d1c06137355497267d05",
+      "name": "atlantis:orb_of_atlantis",
+      "grade": "专项",
+      "tags": [],
+      "observation": "学蓝色半球反光，悬垂部分压暗时会并入深底。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "9fd3626cbc76b213bfe60a21561b445192cea232449417e769c0d094026f7ac4",
+      "name": "environmental:mud_ball",
+      "grade": "反例",
+      "tags": [],
+      "observation": "深底几乎吞掉整个暗块。先提高一整片背侧中调，保留暗边。",
+      "recheck": "用于辨认失败练习，按上述动作重画后换底比较。"
+    },
+    {
+      "digest": "cdb3a9e0895394e25a2a1c0e6254e90db0bc0f54ce6aa2aa21a7269b85c5a71a",
+      "name": "deep_aether:slider_eye",
+      "grade": "精选",
+      "tags": [
+        "圆润",
+        "眼睛",
+        "球体"
+      ],
+      "observation": "大圆面上偏下的暗瞳和上方蓝亮弧分离，底部回光只有一段。",
+      "recheck": "去色后辨圆弧和瞳孔，避免把整颗球填成三角亮芯。"
+    },
+    {
+      "digest": "86315e0c3ee3be3941059b68e1b1ae08af6a5755a08d281ad1e4e6617258d94f",
+      "name": "supplementaries:globes/globe_leftchaotix",
+      "grade": "精选",
+      "tags": [
+        "球体",
+        "金属",
+        "圆润",
+        "地球仪"
+      ],
+      "observation": "弧架从球后绕出，只在下部接台座，球体靠左上冷反光转面。",
+      "recheck": "盖住架子看球，换深底确认外侧弧架仍连续。"
+    },
+    {
+      "digest": "5fc7f02369869024fa48f6bcc02a2bf92a26bf756bdd844aa36754214dbe2881",
+      "name": "adventurez:prime_eye",
+      "grade": "精选",
+      "tags": [
+        "眼睛",
+        "圆润",
+        "宝石"
+      ],
+      "observation": "金色竖瞳落在青绿圆面中央，上深下浅的内圈把焦点托出来。",
+      "recheck": "去色看瞳孔与外圈能否分开。"
+    },
+    {
+      "digest": "ed4edd79868f7a1c447ee0692068a3e1e7a7e375e7a565e4b466afc086d11b33",
+      "name": "artifacts:cloud_in_a_bottle",
+      "grade": "精选",
+      "tags": [
+        "玻璃",
+        "圆润",
+        "试剂",
+        "瓶"
+      ],
+      "observation": "瓶颈下收，浅蓝高光没有跨过中央空腔，斜液面独立。",
+      "recheck": "换白底看右壁，盖住塞子仍要认得出玻璃腹。"
+    },
+    {
+      "digest": "d30753cc654e8c240f50e01f396acc6bc52d9f9ca5646d16f79c42c70c8b6ac3",
+      "name": "enigmaticlegacy:ichor_bottle",
+      "grade": "精选",
+      "tags": [
+        "药剂",
+        "玻璃",
+        "试剂",
+        "瓶"
+      ],
+      "observation": "橙色液体偏左受光，右下留一块红棕深面，冷瓶壁绕过液体。",
+      "recheck": "给液体换色时只动瓶腹，肩与塞子保持原色。"
+    },
+    {
+      "digest": "f23092852a7f55a031c7ce50baab48b3e0a3360cac9674282fee92e87e1a19ac",
+      "name": "ars_nouveau:potion_flask",
+      "grade": "专项",
+      "tags": [],
+      "observation": "只看把手和弯颈的负形，亮底上金黄外沿较浅。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "2dd2545d54a9e4f491967f11c7661525ad01a8b23850fee2611198bfba7e6168",
+      "name": "things:recall_potion",
+      "grade": "专项",
+      "tags": [],
+      "observation": "学矮瓶肩与停水平面，透明感要另看深浅底。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "1f0e08919957cdb6a744a1e4332fd8bdffa932c9a9fb07fa78911728871c27d2",
+      "name": "tconstruct:potion_bucket",
+      "grade": "精选",
+      "tags": [
+        "金属",
+        "圆柱",
+        "桶"
+      ],
+      "observation": "椭圆开口、暗内壁和直身反光各占独立区域，近边比远边重。",
+      "recheck": "先盖住竖亮条，看开口是否仍有厚度。"
+    },
+    {
+      "digest": "98b1c94637c7d2a49aa76e972241d578ada0e2666a12f800932ba4e367e65429",
+      "name": "hybrid_aquatic:message_in_a_bottle",
+      "grade": "精选",
+      "tags": [
+        "玻璃",
+        "斜放",
+        "瓶",
+        "信件"
+      ],
+      "observation": "长颈和软木塞沿同一斜轴，浅色卷纸留在冷色壳内。",
+      "recheck": "去色看塞子与瓶颈交界，再看内纸有无粘住瓶壁。"
+    },
+    {
+      "digest": "db8d13c66fa933dfd1c78f171ab684f38040783245dd93f1592834bbfdcd5535",
+      "name": "irons_spellbooks:blood_vial",
+      "grade": "专项",
+      "tags": [],
+      "observation": "适合暗红液面，须另看深底轮廓。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "f3a331eea74d748490bcf738228e2f993c300b31c603785a777deb6aabd85f74",
+      "name": "tconstruct:bottle/blood_contents",
+      "grade": "排除",
+      "tags": [],
+      "observation": "局部、叠层或单独看缺少完整对象，退出独立物品参考。",
+      "recheck": "仅在找到对应主体时重新按组合审核。"
+    },
+    {
+      "digest": "b581d80217bc7583d1b30495afd24a676d2ced214ec072afb4a01108211bd8d7",
+      "name": "gtceu:glass_vial/765",
+      "grade": "专项",
+      "tags": [],
+      "observation": "学窄长安瓿的留白，浅底补足轮廓。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "c0fe794dc031873886362aaaa2493628b03e5c092efa82231cc4688b72cb0a2a",
+      "name": "atmospheric:aloe_gel_bottle",
+      "grade": "专项",
+      "tags": [],
+      "observation": "可以学玻璃肩的短反光，去色后绿色图符较淡。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "3e43927d9e107e4b619f62b493d7ba6081e3977615cae95c3114b61319a2bc9d",
+      "name": "irons_spellbooks:greater_healing_potion",
+      "grade": "精选",
+      "tags": [
+        "药剂",
+        "圆润",
+        "玻璃",
+        "试剂",
+        "瓶"
+      ],
+      "observation": "红液与淡蓝肩分开，左上一个转折指明光向，右壁只保留窄反射。",
+      "recheck": "把红色换成低饱和色，瓶口仍能认出。"
+    },
+    {
+      "digest": "2c361e3a1c570fc2143c61e182e2796584db19d220f1c72b250589499fde7420",
+      "name": "relics:relic_experience_bottle",
+      "grade": "专项",
+      "tags": [],
+      "observation": "可学金色反射的暖影，遮掉白色高光再判断容器。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "f9789b26dc5d623133730090944a2e703d29193083a8c4992e35cfb6e92cd1de",
+      "name": "vinery:cristel_wine",
+      "grade": "专项",
+      "tags": [],
+      "observation": "只学亮心切面，容易读作水晶。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "e8774889211d337e02e05836a0d63099bf00836e31c4d16224a1586bb5d2c94f",
+      "name": "beachparty:cocoa_cocktail",
+      "grade": "精选",
+      "tags": [
+        "饮品",
+        "杯",
+        "高脚",
+        "玻璃"
+      ],
+      "observation": "深暖色杯腹在收束处压暗，细脚与底座共轴，桌面方向清晰。",
+      "recheck": "遮住顶部小装饰，先读杯，再看两侧留白。"
+    },
+    {
+      "digest": "6a5ba6bf48dd0841576298a007d742ad1f72a978575e82669a922fe02a2b6f89",
+      "name": "farmersrespite:coffee_cake_slice",
+      "grade": "专项",
+      "tags": [],
+      "observation": "学扇形切面与夹层，暗面稍近。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "99baa8135cbf6a31240742d99a9fbc2d0f3ed29fc803aa3b64b91eaaeba4587d",
+      "name": "herbalbrews:tea_kettle",
+      "grade": "反例",
+      "tags": [],
+      "observation": "边线和内部金属面等亮，壶嘴把手糊在一起。先扩大负形。",
+      "recheck": "用于辨认失败练习，按上述动作重画后换底比较。"
+    },
+    {
+      "digest": "dcf9ebb56cfd5326b11e680e770fd7ca8fe4e2f2ad1205717b565ac2d91fa819",
+      "name": "brewery:beer_mug",
+      "grade": "专项",
+      "tags": [],
+      "observation": "参考木桶与箍带交接，内部暗色压缩。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "a7eb2ffafa45a06da0199df6067c47ed0d5da8ccabd76fa327b1867350ca007a",
+      "name": "farm_and_charm:strawberry_tea_cup",
+      "grade": "精选",
+      "tags": [
+        "饮品",
+        "杯",
+        "玻璃"
+      ],
+      "observation": "冷把手留出孔，果实在另一层，深红下沿分开杯身与液体。",
+      "recheck": "灰度看杯耳是否贯通，果实不压过杯口。"
+    },
+    {
+      "digest": "fcc3677cd4023eba952ab2ae04741c4843418a701459660a9e28ec60cad9d458",
+      "name": "farm_and_charm:nettle_tea",
+      "grade": "专项",
+      "tags": [],
+      "observation": "只参考把手开口和液面厚度，白底补外沿。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "7e3c4626929d31ce454c8f557bfc2eb9c2a6785d2d8df55c816f7f2280b0d228",
+      "name": "alexscavesdelight:acid_juice",
+      "grade": "反例",
+      "tags": [],
+      "observation": "绿饮料饱和度挤掉了瓶壁，浅色内外两层争焦点。先拆玻璃和液体。",
+      "recheck": "用于辨认失败练习，按上述动作重画后换底比较。"
+    },
+    {
+      "digest": "484a7aa9d21fa5541c561d279e14f73c2c20821568cb0b53e332c7e759369175",
+      "name": "adorn:mug",
+      "grade": "精选",
+      "tags": [
+        "陶瓷",
+        "杯",
+        "白色",
+        "圆润"
+      ],
+      "observation": "灰内口与大块暖白釉面分层，弯把通过负形显出厚度。",
+      "recheck": "切浅底确认杯缘，再盖住亮部看上口。"
+    },
+    {
+      "digest": "0200fc96ed3440e338fcdb4d23e4078078a9b7de7b2cf6305a9da21080aca75b",
+      "name": "supplementaries:candle_holders/base",
+      "grade": "精选",
+      "tags": [
+        "蜡烛",
+        "灯",
+        "火焰",
+        "发光"
+      ],
+      "observation": "黑铁宽底托住窄蜡柱，高光留在烛芯和蜡面，暗侧回光短。",
+      "recheck": "把火光层拿掉仍能辨底座和蜡身。"
+    },
+    {
+      "digest": "5cf4fb3cca3983bd0fb2d3b12051c5f40556160ff9e1659ed75929d2f33c3405",
+      "name": "decorative_blocks:soul_torch",
+      "grade": "精选",
+      "tags": [
+        "发光",
+        "棒",
+        "火焰",
+        "灯"
+      ],
+      "observation": "青白亮头与深棕窄杆直接相接，冷暖分界在连接点。",
+      "recheck": "去色后检查顶端宽度和下段长度的差异。"
+    },
+    {
+      "digest": "476345b52dcc5bea1589e7363e6a7f3d1d75214f63d179727fbc4387b7f04e76",
+      "name": "expandeddelight:glow_berry_jelly",
+      "grade": "专项",
+      "tags": [],
+      "observation": "玻璃罐内的标记可用，减少小色块。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "6bc7fb43531bba59f33c27842dc8904713feba9cecb9f8ad6fcc22a640328d75",
+      "name": "tetra:module/single/handle/light/bone",
+      "grade": "排除",
+      "tags": [],
+      "observation": "局部、叠层或单独看缺少完整对象，退出独立物品参考。",
+      "recheck": "仅在找到对应主体时重新按组合审核。"
+    },
+    {
+      "digest": "3fab879501d0c1290c48fd5d960415acbcd16b11126cae153c6179f2eb95c546",
+      "name": "forbidden_arcanus:quantum_catcher/light_blue/quantum_catcher_top",
+      "grade": "排除",
+      "tags": [],
+      "observation": "局部、叠层或单独看缺少完整对象，退出独立物品参考。",
+      "recheck": "仅在找到对应主体时重新按组合审核。"
+    },
+    {
+      "digest": "c700ed2a320a14d48481b4bfd5503335292ca9adab5a12371ea3a780692edd6a",
+      "name": "charm:light_gray_bundle",
+      "grade": "反例",
+      "tags": [],
+      "observation": "多个灰环叠在一起，无法看出软包收口。先简化颈口并给底部明确去向。",
+      "recheck": "用于辨认失败练习，按上述动作重画后换底比较。"
+    },
+    {
+      "digest": "72d22c0b709c992cb05f26ada8b376e1fcab1a745c48d90b2d0f8a8c41ff246d",
+      "name": "supplementaries:mining_lantern",
+      "grade": "精选",
+      "tags": [
+        "灯",
+        "提环",
+        "发光"
+      ],
+      "observation": "提梁大方孔、明亮灯芯和底座分成三节，最亮处紧挨暗铜。",
+      "recheck": "换背景查提梁两边，遮住芯光再看灯体。"
+    },
+    {
+      "digest": "026689d3bea03aada54db2128afead1454a9321348fe5766a707da7c0e8be568",
+      "name": "xercamod:glow_squid_ink_paella",
+      "grade": "专项",
+      "tags": [],
+      "observation": "可借低碗和食物高低差，顶部散点需要合并。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "d1e2ef152704abbdbd25fa0dec44959df03d1b2dde3f768da397cc1f314276ba",
+      "name": "create_sa:blazing_pickaxe_glow",
+      "grade": "排除",
+      "tags": [],
+      "observation": "局部、叠层或单独看缺少完整对象，退出独立物品参考。",
+      "recheck": "仅在找到对应主体时重新按组合审核。"
+    },
+    {
+      "digest": "6c86d651c811c19fdd17911362ac39445c190521178d42a03bbd99aca96c65f5",
+      "name": "charm:light_blue_bundle_filled",
+      "grade": "精选",
+      "tags": [
+        "布料",
+        "软包",
+        "绳结"
+      ],
+      "observation": "收紧的窄口压在圆腹上，绑带下的深褶朝同一受力点汇拢。",
+      "recheck": "盖住最亮蓝斑，再看袋口和褶谷。"
+    },
+    {
+      "digest": "e7428af1f39fafdbfbc6ec260d87f795b85025e587b291b68853f97278bf01e7",
+      "name": "tetra:module/single/handle/basic/default",
+      "grade": "排除",
+      "tags": [],
+      "observation": "局部、叠层或单独看缺少完整对象，退出独立物品参考。",
+      "recheck": "仅在找到对应主体时重新按组合审核。"
+    },
+    {
+      "digest": "27fb6d771f094e1cd71697f60c3ebf739efb9b5ef1f38b067ec9fe1d0bb9376f",
+      "name": "tetra:module/double/head/extractor/extractor_right",
+      "grade": "排除",
+      "tags": [],
+      "observation": "局部、叠层或单独看缺少完整对象，退出独立物品参考。",
+      "recheck": "仅在找到对应主体时重新按组合审核。"
+    },
+    {
+      "digest": "d01e2121ac00904054ab1fef5616401408f4629b297ce16dc823611952d2114e",
+      "name": "mekanism:basic_control_circuit",
+      "grade": "专项",
+      "tags": [],
+      "observation": "参考芯片符号与边角，去色要能分出中心。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "1a50d742d550cc26904a2f4768f7696d2825c4df3f464ccbf0bc0de364d45a41",
+      "name": "modern_industrialization:advanced_motor",
+      "grade": "专项",
+      "tags": [],
+      "observation": "学冷金属与橙色转折，蓝色孤点应单独评估。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "7a71023c8c2e2f6387849d9508eb70819dcabf20ec06ff17365fa2b8db51ff10",
+      "name": "gtceu:zpm_sensor",
+      "grade": "反例",
+      "tags": [],
+      "observation": "轮廓接近方块，亮点四散，缩小难辨功能。收成一个信号面。",
+      "recheck": "用于辨认失败练习，按上述动作重画后换底比较。"
+    },
+    {
+      "digest": "89ebb75d728e7dd8506c3a71e5a349166f4a6f262cf628aaf17eab16c4d282ab",
+      "name": "exposure:camera/lens",
+      "grade": "排除",
+      "tags": [],
+      "observation": "局部、叠层或单独看缺少完整对象，退出独立物品参考。",
+      "recheck": "仅在找到对应主体时重新按组合审核。"
+    },
+    {
+      "digest": "8d4c462ea35b167e03a74cbf31b590da6fbb9d50330904f78183b7d8aad68f6a",
+      "name": "indreb:storage/fluid_cell",
+      "grade": "排除",
+      "tags": [],
+      "observation": "局部、叠层或单独看缺少完整对象，退出独立物品参考。",
+      "recheck": "仅在找到对应主体时重新按组合审核。"
+    },
+    {
+      "digest": "f34002a602054c5d8f9e9d02b211c149e53d677ef3634dd66ded1fba37faf2cf",
+      "name": "modularrouters:module/void_module",
+      "grade": "反例",
+      "tags": [],
+      "observation": "深浅背景都难区分内外面。先定义最亮的信息窗。",
+      "recheck": "用于辨认失败练习，按上述动作重画后换底比较。"
+    },
+    {
+      "digest": "ab2d55f444e4bbc4bcfb04b0e5e35fdf131cfbb1dd63be2e0b318d6e6cd731d9",
+      "name": "modern_industrialization:analog_circuit",
+      "grade": "专项",
+      "tags": [],
+      "observation": "可学铜色接点与深底板，避免引脚平均争亮。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "fea11fb083c34196f26c69c68e3a122fce26b05589d5b320c229224d875cdc1c",
+      "name": "jewelry:unique_healing_ring",
+      "grade": "专项",
+      "tags": [],
+      "observation": "参考浅金属与环孔，透明石容易融入白底。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "ffa31c06011346f3551ea655de3aeeeeeb28a88aeb2026e20dcafa44cbef99ed",
+      "name": "jewelry:ruby_ring",
+      "grade": "精选",
+      "local_only": ["戒指"],
+      "tags": [
+        "金属",
+        "宝石戒指",
+        "戒指",
+        "宝石"
+      ],
+      "observation": "斜置金圈中孔连贯，红石压住近端，黄金反光在远侧收短。",
+      "recheck": "去色看托爪和环孔，换暗底看外沿。"
+    },
+    {
+      "digest": "1510b11564d2d499e4871b0d93c6c52ecf036677a9a3d19b982083000453df6c",
+      "name": "modern_industrialization:bronze_ring",
+      "grade": "专项",
+      "tags": [],
+      "observation": "圆环开口干净，白底的金色需加强。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "49adfcbebcfb02eeed3347215ead141499e295148a1f16e76515e1ebc90e9e31",
+      "name": "enigmaticlegacy:golden_ring",
+      "grade": "专项",
+      "tags": [],
+      "observation": "参考椭圆内厚度，近看戒面易与碗混淆。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "9a477d30df91c596db084ae3afa4b13ddd30aa8e2cad60b3c3d1bc8b1db633ce",
+      "name": "malum:necklace_of_blissful_harmony",
+      "grade": "精选",
+      "local_only": ["吊坠"],
+      "tags": [
+        "项链",
+        "链条",
+        "吊坠",
+        "绳索"
+      ],
+      "observation": "链条围成一个大孔，下方蓝坠子是唯一实心重块，冷光在上。",
+      "recheck": "遮住蓝色看负形，近侧链条不与吊坠粘成一块。"
+    },
+    {
+      "digest": "796ec7852aaef42e66045e85350a6cd7e3ea561056e46c869e77be6f6fe1a18a",
+      "name": "occultism:familiar_ring",
+      "grade": "反例",
+      "tags": [],
+      "observation": "反光和褶面同向，环孔被投影堵死。先扩大贯穿孔。",
+      "recheck": "用于辨认失败练习，按上述动作重画后换底比较。"
+    },
+    {
+      "digest": "ea968325023aa659b515b15b1cc70f8b967693dee74c74cb46f06963931de1b4",
+      "name": "irons_spellbooks:mana_ring",
+      "grade": "精选",
+      "local_only": ["戒指"],
+      "tags": [
+        "宝石戒指",
+        "戒指",
+        "宝石",
+        "金属",
+        "圆润"
+      ],
+      "observation": "青色切面用两块亮度转折交代凸面，戒身右下保留一截反光。",
+      "recheck": "试压低宝石高光，确认仍能读出环身的深浅面。"
+    },
+    {
+      "digest": "d5e75f81ea3f8bb01a34d09172c68a35880e81d8ba5576c10ae96b7d02cc6103",
+      "name": "deep_aether:skyjade_ring",
+      "grade": "专项",
+      "tags": [],
+      "observation": "绿色切面围绕内圈，用于研究窄环。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "a6ecba1bc4121354cc2b27da63273fd5553a7da55113d30f9dcb36efeef9eb9a",
+      "name": "beachparty:rubber_ring_pelican",
+      "grade": "专项",
+      "tags": [],
+      "observation": "参考造型环与次形的结合，细节集中在一侧。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "6e3fac09b2e8077ee82a20cbd34de4abb3c894db06edddced9476c2f727a4d41",
+      "name": "botania:super_lava_pendant_gem",
+      "grade": "排除",
+      "tags": [],
+      "observation": "局部、叠层或单独看缺少完整对象，退出独立物品参考。",
+      "recheck": "仅在找到对应主体时重新按组合审核。"
+    },
+    {
+      "digest": "fdf4ae07ecb1160d1f9ef9186916d0c15787d79012252b728960a50af060ccea",
+      "name": "createaddition:electrum_amulet",
+      "grade": "精选",
+      "local_only": ["吊坠"],
+      "tags": [
+        "护身符",
+        "金属",
+        "项链",
+        "吊坠"
+      ],
+      "observation": "细链远端收浅，前端宽金座夹青芯，链孔和暗边都能保住。",
+      "recheck": "在浅底核对细链有无消失，缩小先读到坠子。"
+    },
+    {
+      "digest": "d9bfdefe0f2a0f656355619af337ac1980a245a7b40e24e1b136b5d2cbe23fdc",
+      "name": "ad_astra:wrench",
+      "grade": "专项",
+      "tags": [],
+      "observation": "双端口可读，金属质感需加强。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "19fc2a9bf06044b5c34104b3cffe18ab3c251ffcaed5d264a9918e792fff32f5",
+      "name": "ad_astra:aerolyte_ingot",
+      "grade": "专项",
+      "tags": [],
+      "observation": "学暖金折面，受光跨度偏强。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "4ae81802c21375fa6c9fc2bc567f6302f5d80a136f25ba423a0b2b7c250fecee",
+      "name": "modern_industrialization:beryllium_double_ingot",
+      "grade": "专项",
+      "tags": [],
+      "observation": "对照双层厚度，暗缝区分重复面。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "77909b4dd0b88797ea597d7e74521dfe9acdc8681e34e7a76d1caedccfa27669",
+      "name": "minecraft:keys/monument_boss_key",
+      "grade": "反例",
+      "tags": [],
+      "observation": "浅底几乎只留一团，柄端与主体反差都太低。压暗整段侧面。",
+      "recheck": "用于辨认失败练习，按上述动作重画后换底比较。"
+    },
+    {
+      "digest": "af50c94368147b03410168903fc8ae15683c33e24fb9340cca008e0ecf429f69",
+      "name": "mythicmetals:midas_gold_ingot",
+      "grade": "精选",
+      "tags": [
+        "金属",
+        "金锭",
+        "斜放"
+      ],
+      "observation": "细长亮棱斜穿金色顶面，短端暖暗，近侧保持整块。",
+      "recheck": "去色看顶面、长侧和端面能否逐一指出。"
+    },
+    {
+      "digest": "fd97b8cd2edad827e38a9d3c1664d8e256b375a4281eadeefb5d9a2dc4886407",
+      "name": "modern_industrialization:titanium_gear",
+      "grade": "反例",
+      "tags": [],
+      "observation": "放射纹重复过密，齿轮几乎读成花。先去色，重开齿隙。",
+      "recheck": "用于辨认失败练习，按上述动作重画后换底比较。"
+    },
+    {
+      "digest": "2eae8c92f0743faf24fbaa20a54f78653737ec4286b136cb2d996ba83ac03e01",
+      "name": "mekanism:configurator_wrench",
+      "grade": "精选",
+      "tags": [
+        "扳手",
+        "工具",
+        "维修",
+        "金属"
+      ],
+      "observation": "开口直接由背景切出，握端深、工具头亮，连接处仅一条蓝带。",
+      "recheck": "遮住信号色检查开口在两种背景上是否保留。"
+    },
+    {
+      "digest": "064c6852624db14089821d09e57c31ac5474dc2062af312c3c013a3711cbe1c9",
+      "name": "aquamirae:treasure_pouch",
+      "grade": "精选",
+      "tags": [
+        "背包",
+        "软包",
+        "收口"
+      ],
+      "observation": "深色袋口向上收，袋腹的金色圆记和几枚露出的硬币构成主次。",
+      "recheck": "把零钱去掉后仍要认得钱袋。"
+    },
+    {
+      "digest": "eb2ef2c1faadffa04bd05517df82cb7ca3500a528b6f27433a4cae56c8cda57a",
+      "name": "botania:cosmetic_puffy_scarf",
+      "grade": "专项",
+      "tags": [],
+      "observation": "只借三角披巾的下垂，暗蓝色层次偏近。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "9c0a7b627aa3a15bcfc4d30fb5b5ed25c4132b39a897c1ec45e62255584063c1",
+      "name": "camping:large_backpack",
+      "grade": "精选",
+      "local_only": ["皮革"],
+      "tags": [
+        "背包",
+        "皮革",
+        "布料"
+      ],
+      "observation": "红棕卷顶遮住背面，前袋和侧袋靠深缝分面，前后厚度不同。",
+      "recheck": "去色核对近侧口袋和主袋分离，亮扣不抢轮廓。"
+    },
+    {
+      "digest": "3ddea1e8086bc223d1aaf267d6ec1d4a6174a8becd6fe86259a0b23b1fa66f25",
+      "name": "inmis:frayed_backpack",
+      "grade": "精选",
+      "tags": [
+        "背包",
+        "布料",
+        "软包"
+      ],
+      "observation": "前袋比上翻盖矮，右侧提带留一线空隙，灰阶已足以分前后。",
+      "recheck": "换色时先锁前袋阴影，淡底检查翻边。"
+    },
+    {
+      "digest": "332267aea3d0a878c92a19f5dd3a3328f32eab54a654caa55a71b425e998c348",
+      "name": "quark:backpack",
+      "grade": "专项",
+      "tags": [],
+      "observation": "只借背带和舱口的切分，浅背景偏淡。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "81f1b83fbacabb123b042d52aed6e72c0e5d7703230fa57ac77c779ad7f355f1",
+      "name": "supplementaries:lunch_basket_cloth",
+      "grade": "排除",
+      "tags": [],
+      "observation": "局部、叠层或单独看缺少完整对象，退出独立物品参考。",
+      "recheck": "仅在找到对应主体时重新按组合审核。"
+    },
+    {
+      "digest": "4a68b9c950e8f3680df7e3eda6b33ae3b4178a0293d2f4caa2ad70c767127ed9",
+      "name": "malum:soulwoven_pouch",
+      "grade": "专项",
+      "tags": [],
+      "observation": "观察紫光只落在袋口，暗布面需提亮。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "9dd35db95ef9ff1ef8db19e6843bbcba72212ac7e53ec6a4838e83a84b30af7f",
+      "name": "tconstruct:materials/silky_cloth",
+      "grade": "精选",
+      "tags": [
+        "手帕",
+        "布料",
+        "丝绸",
+        "折布"
+      ],
+      "observation": "折面斜向错开，翻边处亮带突然中断，内暗面顺折线退入。",
+      "recheck": "去色保留翻面，逐条删掉不交代遮挡的纹理。"
+    },
+    {
+      "digest": "b26036bbb33284abfd3d20a84f1bbe3b16f0c4ec092ee2faf5cd2a2a0f692dc1",
+      "name": "usefulbackpacks:backpack_enderchest",
+      "grade": "专项",
+      "tags": [],
+      "observation": "参考环扣露出，背光侧在暗底上需加中调。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "a90f515e7e24fa9a0cbf6a9706eab0ca2edb635c14200afa82fbb0094ff71958",
+      "name": "artifacts:lucky_scarf",
+      "grade": "精选",
+      "tags": [
+        "布料",
+        "围巾",
+        "手帕",
+        "飘带"
+      ],
+      "observation": "柔软长弧在转角处变宽，低处阴影连成面，末端翘起留空。",
+      "recheck": "盖住中间绿亮簇，仍要看清两端高差。"
+    },
+    {
+      "digest": "1af50510bac6a0b418a624b8eafb1dddcca6176dedcd9031e7ff7e96eae885b5",
+      "name": "malum:soulwoven_pouch_filled",
+      "grade": "专项",
+      "tags": [],
+      "observation": "学习系绳压住袋口，暗紫与暗灰较近。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "4f938da1900fea2ecd7a2bfab8d3aceeed98309b7d8ff395c78042aafa7265d2",
+      "name": "ecologics:penguin_feather",
+      "grade": "精选",
+      "tags": [
+        "羽毛",
+        "细杆"
+      ],
+      "observation": "宽浅羽尖压在深色羽轴上，绒面收向细端，只有一次主要明度转折。",
+      "recheck": "缩回原大后分清宽端和轴线，勿均分亮条。"
+    },
+    {
+      "digest": "23574d6747241e40282e298591b6111355277f038bfcfa6b710a69659aa017d0",
+      "name": "betternether:feather_fern",
+      "grade": "反例",
+      "tags": [],
+      "observation": "小片蓝色缺少叶柄或叶脉。扩大一端，产生生长方向。",
+      "recheck": "用于辨认失败练习，按上述动作重画后换底比较。"
+    },
+    {
+      "digest": "5975add7126a9e0185341577d6b85bc354a621e3519489b1e0187ab46e604c2a",
+      "name": "miners_delight:bat_wing",
+      "grade": "专项",
+      "tags": [],
+      "observation": "看蝠翼下沿的凹口，低明度色阶偏闷。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "6df2b0c3c27923d7000194423a1e358e368fcd08670fdaa0bb1f14176796260c",
+      "name": "miners_delight:smoked_bat_wing",
+      "grade": "反例",
+      "tags": [],
+      "observation": "暗色膜面和暗线黏在一起，暗底难认。分离一整面。",
+      "recheck": "用于辨认失败练习，按上述动作重画后换底比较。"
+    },
+    {
+      "digest": "177b61f15e4ad0a2c04943f1381df3b8cc0698e9985b3ef16c55eb674c707224",
+      "name": "aether_redux:accessories/cockatrice_feather",
+      "grade": "专项",
+      "tags": [],
+      "observation": "研究枝叶负形，方向不齐时先合并散枝。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "47c9ac592c01900bd036e6e2e7eea78439ab9a34782b68100f017d2e81cef84a",
+      "name": "botania:cyan_petal",
+      "grade": "专项",
+      "tags": [],
+      "observation": "适合叶脉方向练习，移除亮边后看主体。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "ad1b5fc47c69a4afd2a7c6e286cb21cf6d582259fc67dafda5ee86b9c51b2ba8",
+      "name": "iceandfire:amphithere_feather",
+      "grade": "专项",
+      "tags": [],
+      "observation": "可借羽轴方向，避免根部多色互抢。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "493e3dc756e2147381c708798a02ef90e3163a735b24f690a8b487834c21291f",
+      "name": "regions_unexplored:silver_birch_leaf_litter",
+      "grade": "反例",
+      "tags": [],
+      "observation": "亮底只有一团黄，叶形被亮点切碎。用一条主脉组织亮簇。",
+      "recheck": "用于辨认失败练习，按上述动作重画后换底比较。"
+    },
+    {
+      "digest": "a0e8da675567d04161c89f7a34ee986355615d991c506259a92825f6f135c299",
+      "name": "bloomingnature:fan_palm_sprout",
+      "grade": "专项",
+      "tags": [],
+      "observation": "参考叶冠与细干的比例，合并零碎绿点。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "13e122e4d934a7e08f68c4c429c644a129a3a2026d2b13425cfcfd10822f00df",
+      "name": "natures_spirit:lush_fern",
+      "grade": "反例",
+      "tags": [],
+      "observation": "浅色细枝无主次，在浅底接近消失。先合并叶片。",
+      "recheck": "用于辨认失败练习，按上述动作重画后换底比较。"
+    },
+    {
+      "digest": "cfd03ca977144f54b331655b2851acc9db518b9093a8c433aad31ecddd69d6cf",
+      "name": "collectorsreap:salmon_wrapped_prawn",
+      "grade": "精选",
+      "tags": [
+        "鱼饵",
+        "水生物",
+        "虾"
+      ],
+      "observation": "暖色腹节沿弧落下，尾扇回折，内侧暗槽留在弯曲处。",
+      "recheck": "去掉几处节纹，确认弯曲方向与尾端仍可读。"
+    },
+    {
+      "digest": "25fbc53e34da0bf633ab8877c73b1c1e8442c61026d1f4f004d28d9066df89aa",
+      "name": "oceansdelight:cooked_stuffed_squid",
+      "grade": "专项",
+      "tags": [],
+      "observation": "看窄端和切口即可，脱离名字像乐器。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "531ca9ae553b28ffedc7e05786e5655aa2c0c878fb353a8eec9a3a4ac871c8f4",
+      "name": "aquaculturedelight:tuna_spaghetti",
+      "grade": "专项",
+      "tags": [],
+      "observation": "盘内的暖色分区可学，保留更大的顶面。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "85a0f655c7c632dec61021bc7317c4512d46cf44b511a80b94c17207008250ce",
+      "name": "lilis_lucky_lures:fish_net",
+      "grade": "专项",
+      "tags": [],
+      "observation": "网孔节奏可用，低对比时合并网格。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "b9b82150d4916df2d90bd9556cb1cac5a36bc5d1fd538dbd37f244d0ec5f96f1",
+      "name": "botania:goldfish",
+      "grade": "精选",
+      "tags": [
+        "金鱼",
+        "鱼",
+        "水生物"
+      ],
+      "observation": "圆头紧接鼓腹，背鳍只突出一块，尾柄缩紧后再放成分叉。",
+      "recheck": "去色再看头、眼、尾的方向；鳞片最后加。"
+    },
+    {
+      "digest": "6d484acba424fe8c48189cba5925765a800d519170af355326655ac3d67da0cc",
+      "name": "naturalist:bass",
+      "grade": "专项",
+      "tags": [],
+      "observation": "参考前腹和背鳍的斜轴，减轻内纹。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "c3b225f2ac7c0dee3674cf654ae5ffa2998d0697a73484424b5c90be67f03a03",
+      "name": "tide:crystalline_carp",
+      "grade": "专项",
+      "tags": [],
+      "observation": "只借斜向鱼体与尾柄，色阶压得太暗。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "2c57f10eb12bd3ffa2e39504345b2bff58f4d9a26c1ee0b23b9bf5d6ce1e939c",
+      "name": "culturaldelights:fish_taco",
+      "grade": "专项",
+      "tags": [],
+      "observation": "只学浅色卷饼边包住馅料，顶部碎点要收。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "4335bf74b93aa390bb6f26b81ce68b6e391e0586eef268757fbfb8d5e881f472",
+      "name": "upgrade_aquatic:perch",
+      "grade": "反例",
+      "tags": [],
+      "observation": "腹线被绿色短点截碎，鱼尾与身体黏连。重画单色轮廓。",
+      "recheck": "用于辨认失败练习，按上述动作重画后换底比较。"
+    },
+    {
+      "digest": "f18d2ced9dd648a07ffcb7c8b23aef921b8be664d38a958aedc56179db593d3e",
+      "name": "farmersdelight:cooked_cod_slice",
+      "grade": "专项",
+      "tags": [],
+      "observation": "适合斜向食物分节，端部会像面包。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "c069bf17888f96b3b8d61253cea954a8d3601d0d2a5db374b14e3f4c2f43c2c7",
+      "name": "aquamirae:terrible_helmet",
+      "grade": "专项",
+      "tags": [],
+      "observation": "透空眼孔可学，发光边保留一个重点。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "c48a7e36a13268e0f95b82a95ea268a778150238288e5c3bb09d87613d5ade56",
+      "name": "atlantis:orichalcum_boots",
+      "grade": "精选",
+      "tags": [
+        "靴子",
+        "装备",
+        "外骨骼"
+      ],
+      "observation": "靴筒留长面，两个鞋尖向外，膝侧亮条和短底面分开。",
+      "recheck": "遮住金边，仍应有脚背、鞋筒和中缝。"
+    },
+    {
+      "digest": "1ec5c1382cb96948b03f846401fee468464ed4c6d28ac5edf45e37d8bcbf5160",
+      "name": "iceandfire:armor_silver_metal_helmet",
+      "grade": "精选",
+      "local_only": ["面具"],
+      "tags": [
+        "头盔",
+        "金属",
+        "面具"
+      ],
+      "observation": "亮额沿帽顶转暗，面窗下的两处深空隙成对，顶部小饰只占一段。",
+      "recheck": "先关掉顶饰看眉线和面窗，再查中轴。"
+    },
+    {
+      "digest": "e1292ef26a5151985742078c8846710c12f46e7f99cf2997d355042dc634d265",
+      "name": "additionaladditions:rose_gold_boots",
+      "grade": "专项",
+      "tags": [],
+      "observation": "观察镜像鞋底的落点，反光须按同一光源重排。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "bfd75303b8239a6f50adc7241f3bf82096771e507391205231563784d140469b",
+      "name": "botania:manasteel_boots",
+      "grade": "专项",
+      "tags": [],
+      "observation": "看双脚间距与外伸的趾，不套用电蓝色。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "02ecb3d8b3a1da533590196e7151fff2ad0a407150522993cd897d05c1235016",
+      "name": "mythicmetals:armor/steel_helmet",
+      "grade": "反例",
+      "tags": [],
+      "observation": "深色面窗和下沿在深底并成黑块。用中间调分离眉线。",
+      "recheck": "用于辨认失败练习，按上述动作重画后换底比较。"
+    },
+    {
+      "digest": "bac3ccb2c93a23cfd40ef36184b543bdcb2cb1fec261ad9c76e90e410c41878a",
+      "name": "mythicmetals:armor/aquarium_helmet",
+      "grade": "专项",
+      "tags": [],
+      "observation": "参考胸前的收口和腰部留白，肩饰亮度较高。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "ac8d5506e37b0c7d2773a87752298e47699b3f1e50226263b2c44418048fe355",
+      "name": "iceandfire:tide_bronze_boots",
+      "grade": "反例",
+      "tags": [],
+      "observation": "第一眼是两片棕色，暗底丢失鞋面体积。加一处脚背转折。",
+      "recheck": "用于辨认失败练习，按上述动作重画后换底比较。"
+    },
+    {
+      "digest": "5ae1fb21b09db799f1fa27b6189ae1f392d83ac319171b3abeb030a008e7223c",
+      "name": "extended_industrialization:nano_helmet",
+      "grade": "排除",
+      "tags": [],
+      "observation": "局部、叠层或单独看缺少完整对象，退出独立物品参考。",
+      "recheck": "仅在找到对应主体时重新按组合审核。"
+    },
+    {
+      "digest": "0ccb5ffa11907162523e9f58b018b71088d432ebba2387bff3f8815e4b4d2cff",
+      "name": "alexsmobs:novelty_hat",
+      "grade": "专项",
+      "tags": [],
+      "observation": "只取软管的开口，删掉外缘抢眼亮色。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "fa4a711e997b70ca81eef3d8e9ec66c2bf91fe72b580c2f52c8ac9c2d97acdf5",
+      "name": "betternether:flaming_ruby_boots",
+      "grade": "专项",
+      "tags": [],
+      "observation": "只看足尖向外的转向，深色部分需补反光。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "2f144b48ff4ea7df2977739975f039861c98899de00f5cce8640b7ef999d0bee",
+      "name": "ars_nouveau:alchemists_crown",
+      "grade": "精选",
+      "local_only": ["眼镜"],
+      "tags": [
+        "眼镜",
+        "镜片",
+        "金属"
+      ],
+      "observation": "两侧等大的金框同高，中轴宝石略高，细链在下方留出空白。",
+      "recheck": "去色看两侧镜片，细链单独检查。"
+    },
+    {
+      "digest": "6ee18f4f9b89222a2b72f2ca5b78e7faa7936725a0a1b3927ab0931f047635d7",
+      "name": "refinedstorage:security_card/active",
+      "grade": "精选",
+      "tags": [
+        "卡片",
+        "纸张",
+        "凭证"
+      ],
+      "observation": "斜角白卡用窄厚边衬起，上端蓝标与下端小字分开。",
+      "recheck": "把小字抹掉，卡角和标记保持可读。"
+    },
+    {
+      "digest": "8b256e8c76c2931658c427337dba77e244384107e848d604b102d16449251a2c",
+      "name": "crabbersdelight:note",
+      "grade": "专项",
+      "tags": [],
+      "observation": "斜纸和细笔交叠可学，浅底白纸边缘较弱。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "2894a74eb3faea35d66a90382be5b5bafd830526e774bf60fa59bcb6eadb4f9c",
+      "name": "mysticalagriculture:guide_book",
+      "grade": "精选",
+      "local_only": ["书签"],
+      "tags": [
+        "书册",
+        "纸张",
+        "书签"
+      ],
+      "observation": "白色页块夹在暗封皮之间，红书签越过前沿，书脊与页边同向。",
+      "recheck": "去色确认纸页折向，换浅底检查书签。"
+    },
+    {
+      "digest": "969aba41a410c227d954be31778bc11fda4ac90e56b35b8df8e176a16cd1df39",
+      "name": "atlantis:linguistic_glyph_s_scroll",
+      "grade": "精选",
+      "tags": [
+        "卷轴",
+        "纸张"
+      ],
+      "observation": "两端卷边高低错落，浅纸上留一枚深图符，短投影说明卷口。",
+      "recheck": "去掉图符看两端和中间凹面。"
+    },
+    {
+      "digest": "b8bd5f19078746853842990519b0bf15ef242232d4d8597a60e903145d2e2786",
+      "name": "things:displacement_page",
+      "grade": "反例",
+      "tags": [],
+      "observation": "白色大块和发光边近乎等亮。给纸面留下一个深色角。",
+      "recheck": "用于辨认失败练习，按上述动作重画后换底比较。"
+    },
+    {
+      "digest": "de39e56a436f98aca2cc12119dd4bc0909430701a9de1b443335fc8de8aa66d1",
+      "name": "ars_nouveau:mod_scroll",
+      "grade": "专项",
+      "tags": [],
+      "observation": "学卷口与主体宽度差，去掉字母再辨形。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "7396e3fb01e45da892ff947461b05c05dca77a2e4aaeecc162e015d57ded76be",
+      "name": "ars_nouveau:scryer_scroll",
+      "grade": "专项",
+      "tags": [],
+      "observation": "中心刻印的布局可学，边缘明度较浅。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "1c008634cf473c1f7cb4f3e31ba919f202f8d33e724ba373cc99978f1b044e6e",
+      "name": "ae2:card_fuzzy",
+      "grade": "专项",
+      "tags": [],
+      "observation": "只看板面和侧接口，格纹过密。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "0e7672572d8181699b8c27cadff3c19394ac21998d196da6ac67076461c39971",
+      "name": "hexerei:book_canvas",
+      "grade": "排除",
+      "tags": [],
+      "observation": "局部、叠层或单独看缺少完整对象，退出独立物品参考。",
+      "recheck": "仅在找到对应主体时重新按组合审核。"
+    },
+    {
+      "digest": "84fd0b6f79540ddfa330b8de1b9e8b1b79e94482bdd4a590b46e8c3b27edc629",
+      "name": "tetra:scroll_dark",
+      "grade": "专项",
+      "tags": [],
+      "observation": "末端卷口可参考，暗棕需要明度分区。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "062f58bc559f42a397aab2b031b3f07d53fbf10979018a7b859da193bde2bf8b",
+      "name": "enigmaticlegacy:heaven_scroll",
+      "grade": "精选",
+      "tags": [
+        "卷轴",
+        "发光",
+        "星光"
+      ],
+      "observation": "深紫纸卷用上下金轴框住，中间星点聚在一处，暗面保留大片。",
+      "recheck": "熄掉星点看两根卷轴，恢复后纸面仍有深色。"
+    },
+    {
+      "digest": "eb244a55401cb3d08c84f098ea2b384aa1ed348eeca95285d8e9712ac5c92842",
+      "name": "aquaculture:quartz_hook",
+      "grade": "专项",
+      "tags": [],
+      "observation": "学环形连接的负空隙，浅底轮廓偏弱。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "782ed970bc3cc5274dc487a12a273929a5ddd78ed1822c0e71b157a8d7cb1f11",
+      "name": "hexerei:selenite_shard",
+      "grade": "专项",
+      "tags": [],
+      "observation": "参考银色切面，体积与金属锭相似。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "c643e7f71bfa7d33f37b27c5e8a9e5d7416929211bac3dce0963ace76b08e6da",
+      "name": "mekanism:enriched_diamond",
+      "grade": "专项",
+      "tags": [],
+      "observation": "学三角晶面，浅底的青白需降一档。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "a68dcec2a3cff2259fefbc99679289ebf834ba759c0a2e37fe6727e40217d50f",
+      "name": "occultism:soul_shard",
+      "grade": "专项",
+      "tags": [],
+      "observation": "学宝石与暗框分离，宝石高光偏弱。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "548c8deec8e7a850c71de153440f887340917c85a5b30add9943b551a172fdf0",
+      "name": "ad_astra:ice_shard",
+      "grade": "精选",
+      "tags": [
+        "晶体",
+        "冰",
+        "斜放"
+      ],
+      "observation": "长轴两侧用浅蓝侧面和窄白棱区分，尖端连续收窄。",
+      "recheck": "遮住最白面仍可辨切面，避免套到圆果上。"
+    },
+    {
+      "digest": "dbfe118b4699dfc7f39d1291b1ae202355c69884a84166cec51a234c82f4ec61",
+      "name": "gtceu:material_sets/certus/gem",
+      "grade": "专项",
+      "tags": [],
+      "observation": "观察宝石的主侧面转折，颜色不作为选色基准。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "e8458464f634899ac67c5fe51da25bc9a80104db5110e609590daddd07c22c47",
+      "name": "iceandfire:wither_shard",
+      "grade": "排除",
+      "tags": [],
+      "observation": "局部、叠层或单独看缺少完整对象，退出独立物品参考。",
+      "recheck": "仅在找到对应主体时重新按组合审核。"
+    },
+    {
+      "digest": "1419ae6c9d58518dfbe6adb6b456c41ef45fb447566da7e38094cc1d406b4120",
+      "name": "tconstruct:materials/silky_jewel",
+      "grade": "精选",
+      "tags": [
+        "宝石",
+        "金属",
+        "椭圆",
+        "圆润"
+      ],
+      "observation": "上下短弧、两侧长直段组成椭圆，左上留亮角，右侧沉入橙影。",
+      "recheck": "去色看侧厚，转九十度复查端部。"
+    },
+    {
+      "digest": "f14480a432203acca075151bbcbe626bc5e7646fa0ec589a5f887a51eaef1024",
+      "name": "tconstruct:materials/cobalt_shard",
+      "grade": "专项",
+      "tags": [],
+      "observation": "只取蓝晶切面，暗底轮廓需提亮。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "b9772e13b38a3d8f12d085712cf75a58369bc347345ac13548e2e95fd4fed062",
+      "name": "mysticalagriculture:infusion_crystal",
+      "grade": "专项",
+      "tags": [],
+      "observation": "研究圆顶收窄的下端，浅色遮挡后须补暗边。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "6dd94195d236b7c5eb1e5b31cf3e43ab5051eb59ce7665288b28b4130824aa2b",
+      "name": "gtceu:crystal_soc",
+      "grade": "反例",
+      "tags": [],
+      "observation": "浅色内容与小轮廓在两种底上都缺少唯一用途信号。放大关键部位。",
+      "recheck": "用于辨认失败练习，按上述动作重画后换底比较。"
+    },
+    {
+      "digest": "c7f87bbfa53b01a2b0cf49125ce2942ab660f05ebf3f65cf96bcdd28302d355a",
+      "name": "collectorsreap:large_lucuma_boat",
+      "grade": "反例",
+      "tags": [],
+      "observation": "船舱边和船外轮廓混成深褐块，先挖出浅色舱面。",
+      "recheck": "用于辨认失败练习，按上述动作重画后换底比较。"
+    },
+    {
+      "digest": "bde72e37ffd95f08bc73411c7d4869a13f273589774093a12b37a8ca385e0a4c",
+      "name": "betternether:anchor_tree_chest_boat",
+      "grade": "专项",
+      "tags": [],
+      "observation": "参考船体与箱体叠压，整体明度过近。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "0d080ffb58d57e6184579137d4ca0ed45401787009cf0e88db10da770fcedc6b",
+      "name": "atmospheric:chest_boat/aspen_chest",
+      "grade": "排除",
+      "tags": [],
+      "observation": "局部、叠层或单独看缺少完整对象，退出独立物品参考。",
+      "recheck": "仅在找到对应主体时重新按组合审核。"
+    },
+    {
+      "digest": "7cdedc73fb5b2a374565483984d511b91618ddab5b2eea333b665bf7928061f7",
+      "name": "naturesaura:mover_cart",
+      "grade": "精选",
+      "tags": [
+        "车",
+        "机械",
+        "车厢"
+      ],
+      "observation": "座舱的绿色窄带只在转折处下折，灰色顶面与双侧板方向一致。",
+      "recheck": "关掉绿带仍要看出车厢的两个侧面。"
+    },
+    {
+      "digest": "d2c57e5dadf31b97abc480a51b371ea5ffdd630f753f800fc52cb3a5b866469a",
+      "name": "ars_nouveau:archwood_boat",
+      "grade": "专项",
+      "tags": [],
+      "observation": "参考凹舱与外伸部分，灰色材质偏平。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "e27b888fe8a0aa82f659e95a87ae6e1ba485e8a62c8e8f93ac6e8c039d30ff15",
+      "name": "meadow:sheep_cheese_wheel",
+      "grade": "专项",
+      "tags": [],
+      "observation": "仅参考轮形奶酪的圆底，浅色切面较虚。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "6418fa13fc3804b79e8ba76db9a4300fe42e2e10984b25ce5245ed0355c7389f",
+      "name": "immersive_aircraft:cargo_airship_color",
+      "grade": "排除",
+      "tags": [],
+      "observation": "局部、叠层或单独看缺少完整对象，退出独立物品参考。",
+      "recheck": "仅在找到对应主体时重新按组合审核。"
+    },
+    {
+      "digest": "608f3eb3a080bf1c7b861824f30d79930ad18719ffda9d10a08440560ec1762f",
+      "name": "immersive_aircraft:airship_color",
+      "grade": "排除",
+      "tags": [],
+      "observation": "局部、叠层或单独看缺少完整对象，退出独立物品参考。",
+      "recheck": "仅在找到对应主体时重新按组合审核。"
+    },
+    {
+      "digest": "48439b5743647abaa46aaa64a8c3039d4c4cf6b8009ba9995d3040fc2b4e8e17",
+      "name": "ad_astra:wheel",
+      "grade": "专项",
+      "tags": [],
+      "observation": "只看同心轮圈，深底外沿很弱。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "760f74c4513b41413f4ef3b34e26153190a95b796748f869aa0ea745a433713f",
+      "name": "xercamod:cheese_wheel",
+      "grade": "精选",
+      "tags": [
+        "奶酪",
+        "圆润",
+        "切面"
+      ],
+      "observation": "扁圆顶面在缺口处断开，切面比外皮更亮，背侧压暗。",
+      "recheck": "遮住最高亮，看缺口是否仍明确。"
+    },
+    {
+      "digest": "3d2f59ccb4b1ed8602eae6ebbafdce2da0e74ce3e1b86f62db384fc640d2c3d7",
+      "name": "neapolitan:banana_bread",
+      "grade": "精选",
+      "tags": [
+        "面包",
+        "切面",
+        "食物"
+      ],
+      "observation": "深色外皮包住偏右的暖色切面，顶面只在一侧起伏。",
+      "recheck": "移除表皮杂点，切面厚度仍要成立。"
+    },
+    {
+      "digest": "88a19aebddd9620aa219dbf9d4c3b0413901cfb2813241d49bc73b0430aa5955",
+      "name": "neapolitan:mint_chocolate",
+      "grade": "反例",
+      "tags": [],
+      "observation": "遮住绿点后只剩斜方块，重新安排薄荷和巧克力的分界。",
+      "recheck": "用于辨认失败练习，按上述动作重画后换底比较。"
+    },
+    {
+      "digest": "df2a1ff93e3b815b1f7e5d6dd3193f498a0644e4c83f626e6c8376101a82a456",
+      "name": "bakery:glowberry_pie_slice",
+      "grade": "专项",
+      "tags": [],
+      "observation": "学热色溢光，强光合并时要保留馅层。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "e0faf012d4bf24831f3044384245c0bcf5426bd7d1cd4d944d3917862405f28d",
+      "name": "create:bar_of_chocolate",
+      "grade": "专项",
+      "tags": [],
+      "observation": "参考斜向扁块的厚度，巧克力分格较弱。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "12c4c60a2136e1b594c2680e4de373706b83498aeb8b7e8d7c0f0d7ae98e7302",
+      "name": "alexscavesdelight:bioluminesscence_pie",
+      "grade": "专项",
+      "tags": [],
+      "observation": "学习缺口，不沿用浅蓝和黄的等面积配色。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "c18f5aca00d1b8ba373602e722a2d67941af2e01fd7f08a4784fd6a3dbb0a97c",
+      "name": "xercamod:croissant",
+      "grade": "精选",
+      "tags": [
+        "牛角包",
+        "弧形",
+        "面包"
+      ],
+      "observation": "弯弧两端逐步收细，宽腹褶层顺弧重叠，背光聚在底沿。",
+      "recheck": "遮住高光，观察弧内背景与外弧的厚度差。"
+    },
+    {
+      "digest": "3abcd72758f63cee5ba501508346073e981a082ad94ce1d096bdf610701155ba",
+      "name": "pneumaticcraft:sourdough_bread",
+      "grade": "反例",
+      "tags": [],
+      "observation": "褐色整体过平，缺少顶面和切口的转折。把面包腹部光影拉开。",
+      "recheck": "用于辨认失败练习，按上述动作重画后换底比较。"
+    },
+    {
+      "digest": "dfe330780e49ea8e65cfd7c9d0cfa32f94fbd0681031f64fbdde6f16809625e1",
+      "name": "bakery:cake_stand",
+      "grade": "专项",
+      "tags": [],
+      "observation": "参考透明罩的选择性边线，须注意浅底。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "aeedcc1a1c45bceeb6d86014ee55be346ed8c6343c210576f2b83d03e97cd9de",
+      "name": "create:blaze_cake",
+      "grade": "专项",
+      "tags": [],
+      "observation": "参考饼体横向分层，中心亮色面积略多。",
+      "recheck": "只观察所列局部；整体另选精选对照。"
+    },
+    {
+      "digest": "2b40410c30950caf66ccd03798853130df63a05686ba75a2630cf97af4cd0bd7",
+      "name": "delightful:source_berry_ice_cream",
+      "grade": "精选",
+      "tags": [
+        "冰淇淋",
+        "浆果",
+        "甜点"
+      ],
+      "observation": "小颗果实压在浅紫色圆帽上，深金碗底用窄暗缝分离。",
+      "recheck": "去掉小果先辨冷甜品与底托，缩小后紫色仍有体积。"
+    }
+  ]
+}

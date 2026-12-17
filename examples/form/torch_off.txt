@@ -1,0 +1,30 @@
+N = #22324C
+S = #485974
+B = #73849D
+M = #A1C0D2
+W = #FFFDEE
+Y = #FFC553
+O = #E89038
+G = #B5632F
+F = #835136
+A = #298AB8
+T = #30BFD2
+J = #82EEFA
+E = #845B46
+---
+..........EGE...
+........YNNNNNG.
+........YNJWJNF.
+.......ONWJTTJNF
+......GONJTTAANF
+......OGNTTAAANF
+......FGNNTAANF.
+......YOGNNNNNF.
+.....BYYOOOOF...
+....BYONSFGF....
+...MYOGF........
+..MYOGF.........
+.BYOGF..........
+..BBS...........
+...S............
+................

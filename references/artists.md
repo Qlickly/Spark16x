@@ -128,3 +128,31 @@
 - Derek Yu 的 [Basics](https://derekyu.com/makegames/pixelart.html) 和 [Common Mistakes](https://derekyu.com/makegames/pixelart2.html) 对应第二、三、八、九、十二课。比较角色尺寸变化后的起稿方式。
 - Pedro Medeiros 的 [教学图目录](https://saint11.art/blog/pixel-art-tutorials/) 中，[描边](https://saint11.art/img/pixel-tutorials/Outlines.gif) 对应第一课，[金属](https://saint11.art/img/pixel-tutorials/Metal.gif) 和 [宝石](https://saint11.art/img/pixel-tutorials/gems.gif) 对应第六、七课，[扫光](https://saint11.art/img/pixel-tutorials/Shine.gif)、[冲击](https://saint11.art/img/pixel-tutorials/Impact-export.gif) 与 [破碎](https://saint11.art/img/pixel-tutorials/Breaking.gif) 对应第十、十一课。
 - Raymond Schlitter（Slynyrd）的 [Color Palettes](https://www.slynyrd.com/blog/2018/1/10/pixelblog-1-color-palettes) 对应第十二课。[Items](https://raymond-schlitter.squarespace.com/blog/2019/12/21/pixelblog-24-items) 与 [Tiny Pixels](https://raymond-schlitter.squarespace.com/blog/2023/11/26/pixelblog-47-tiny-pixels) 可用于对照第八、九课的小尺寸取舍。原课练习的视角、色数与动作约束只在该题设下使用。
+
+## 附节　复画十六格物品
+
+核对自 Slynyrd 三篇教程原文，对照实验与取舍的说法是本项目推导。
+
+一、先定预算。[Items](https://www.slynyrd.com/blog/2019/12/21/pixelblog-24-items) 的示范统一 16×16、侧视投影、每件约六色以内，同组物品的风格与投影须一致。开稿先确定投影角度和每种材料需要的明暗面，在副本上合并相邻明度档，对照后再定。六色只是一道练习的预算。撤回时机：材质对撞必须第二色族时放宽上限，按第十二课共享端点。
+
+二、删到只剩身份。[Tiny Pixels](https://www.slynyrd.com/blog/2023/11/26/pixelblog-47-tiny-pixels) 认为像素画的美感来自信息缺失，观者以想象补全，熟练者的病是替观众画得太多；小画布上挪动一两格就等于转头换姿。每添一处细节，在副本上删掉对照，身份无损就不留。撤回时机：生僻物品缺乏通用认知，1× 下认不出用途时，补回最有辨识力的一处信号。
+
+三、光源最先定。[Light and Shadow](https://www.slynyrd.com/blog/2018/6/15/pixelblog-6-light-and-shadow) 建议起稿即确立光源，上方来光最自然，左上或右上兼顾动感与平衡；投影锐利读作晴，柔化读作阴。撤回时机：物体自发光或设定底光逆光时以设定为准，无地面的界面陈列省略投影。
+
+四、高光认材质。Items 提醒扫光用在食物上可能显怪。硬亮表面给扫光，食物等有机材质用静的短亮簇，各画一版对照取舍。撤回时机：整组物品要统一反馈语言时，一致性优先于单件的材质个性。
+
+## 像素金属的原图课
+
+### 金属、塑料和运动中的棱面
+
+Pedro Medeiros 的 [Metals 教学动图](https://saint11.art/img/pixel-tutorials/Metal.gif) 可从[作者目录](https://saint11.art/blog/pixel-art-tutorials/)定位。先看左上步骤，再看右上金属与塑料的两条色阶，最后只盯着同一柄剑的两个面。
+
+- **作者讲解**：先确立形、基本受光和阴影，之后加背光、镜面亮斑和环境反射。可以用成组亮暗带简化反射，亮度和位置随观察角度变化。保养和磨损也影响光泽。
+- **读图观察**：右上金属示例的亮段夹在深浅不同的色段之间，塑料对照的明暗过渡较简单。剑身上相邻棱面轮流转亮，剑尖和护手仍给出形状依据。色表图例的斜切边用于分隔色样，别照着边界给每个零件加锯齿。
+- **16 格迁移**：先在一处受光面上加一组反射，遮掉看它交代的是棱、映入物，还是多余的装饰。静止稿选一个角度；动稿看同一条棱在哪几帧进入亮区。若两边一直同亮，先把背向一面压回本色。
+
+### 光滑板面与窄边的区别
+
+对照 Roman Gurbanov 的 [Metal Plate](https://pixelart.school/learn/pixel-art-metal) 第 2、3、5 步：先用外倒角表现厚度，再在内面分组排斜纹，压印槽另用反向明暗。只看前后两张，能区分哪几段在表达结构，哪几段在表达光滑。再看 [Pipes](https://pixelart.school/learn/pixel-art-pipes) 的竖管，亮暗沿截面排开，笔直管身上的色带保持连续。
+
+**16 格迁移**：保留朝光的倒角，临时撤掉整组斜纹。若外形与光泽都能读，细边就用这版。反射过弱时先补一个有方向的亮段。槽像凸起时，调换槽唇的明暗。看[金属原图课](materials.md#金属原图课)的 M2、M5、M6 分别比较弯头、宽板与斜杆。

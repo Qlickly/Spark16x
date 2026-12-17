@@ -42,6 +42,51 @@ class SparkTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'目标已存在'):
             self.render(EX/'braised_rice.txt')
 
+    def test_reserved_edges_preserve_order_not_palette(self):
+        def pair(name, top, bottom):
+            return self.sprite(name, [top.ljust(16,'.'), bottom.ljust(16,'.')] + ['.'*16]*14)
+        plan = pair('edge','Xo','o.')
+        draft = pair('kept','XoX','oXX')
+        draft.write_text(draft.read_text(encoding='utf-8').replace('#DB5E24','#FFFFFF').replace('#423249','#0A0A0A'),encoding='utf-8')
+        report = self.render(draft,'--keep-edges',plan)['edges']
+        self.assertEqual(report['pairs'], 2)
+        self.assertEqual(report['min_gap'], 245)
+        self.assertEqual(report['weakest_xy'], [[[0,0],[1,0]], [[0,0],[0,1]]])
+
+    def test_locked_silhouette_can_lose_a_rib(self):
+        def row(name, pixels):
+            return self.sprite(name, [pixels.ljust(16,'.')]+['.'*16]*15)
+        plan = row('rib','.oX.')
+        shape = row('shape','XXXX')
+        self.render(row('unchecked','XXXX'), '--lock',shape)
+        for name, pixels, error in [('merged','XXXX','合并'),('swapped','XXoX','反转')]:
+            with self.assertRaisesRegex(ValueError, error + r'.*\[1, 0\].*\[2, 0\]'):
+                self.render(row(name,pixels), '--lock', shape, '--keep-edges',plan)
+            self.assertFalse((self.dir/'out'/(name+'.png')).exists())
+        with self.assertRaisesRegex(ValueError, '缺失'):
+            self.render(row('hole','X.XX'), '--keep-edges',plan)
+        with self.assertRaisesRegex(ValueError, '相邻'):
+            self.render(shape, '--keep-edges',row('gap','X.o'))
+
+    def test_teaching_examples_and_flattened_detail(self):
+        load, check, split = TOOLS['load'], TOOLS['check_edges'], TOOLS['split']
+        for prefix, item in [('silk','silk_parasol'), ('plume','cloud_plume')]:
+            plan = EX/'form'/(prefix+'_edges.txt')
+            tones = EX/'form'/(prefix+'_values.txt')
+            color = EX/'form'/(item+'.txt')
+            before = self.render(tones, '--max-colors',3, '--keep-edges',plan)
+            after = self.render(color, '--lock',tones, '--keep-edges',plan)
+            self.assertEqual(before['edges']['pairs'],after['edges']['pairs'])
+            with Image.open(self.dir/'out'/(item+'.png')) as saved:
+                sprite = saved.convert('RGBA')
+            stencil = load(plan)
+            # Flatten only the reserved cells. The silhouette and all other pixels survive.
+            erased = sprite.copy()
+            erased.paste('#53759A', (0,0,16,16), stencil.getchannel('A'))
+            self.assertTrue(np.array_equal(split(erased),split(sprite)))
+            with self.assertRaisesRegex(ValueError,'合并'):
+                check(erased,split(erased),stencil)
+
     def test_restricted_region_and_lock(self):
         def src(name,line):return self.sprite(name,[line.ljust(16,'.')]+['.'*16]*15)
         base=src('base','XXX');area=src('area','.X.X')
@@ -131,6 +176,70 @@ class SparkTests(unittest.TestCase):
         tilt[2,6]=True
         self.assertEqual(TOOLS['mirror'](tilt,(0,0,15,15))['unpaired_xy'],[[6,2]])
         with self.assertRaises(ValueError): TOOLS['mirror'](tilt,(1,1,1,1))
+
+    def test_strict_vertical_check_prevents_export_but_axis_still_diagnoses(self):
+        draft=EX/'form/stamp_offset.txt'
+        with self.assertRaisesRegex(ValueError,'共轴.*7 格'):
+            self.render(draft,'--require-symmetry')
+        self.assertFalse((self.dir/'out').exists())
+        report=self.render(draft,'--axis',7.5,0,7.5,15)
+        self.assertEqual(len(report['axis']['unpaired_xy']),7)
+        rows=TOOLS['vertical_symmetry'](TOOLS['split'](TOOLS['load'](draft)))
+        self.assertEqual(rows['axis_x'],7.5)
+        self.assertEqual(rows['offset_rows'],[[i,7.0] for i in range(8,15)])
+        with self.assertRaisesRegex(ValueError,'竖轴'):
+            self.render(draft,'--require-symmetry','--axis',0,0,15,15)
+
+    def test_half_draft_reflects_steps_and_open_notches_without_overwriting(self):
+        left=['.XXX............','X..XXXXX........','X..X............','XXXXX...........']+['.'*16]*12
+        draft=self.sprite('cap',left)
+        report=self.render(draft,'--mirror-half','left','--axis',7.5,0,7.5,15)
+        self.assertEqual(report['symmetry']['unpaired_xy'],[])
+        mask=TOOLS['split'](TOOLS['load'](self.dir/'out/cap_shape.txt'))
+        self.assertTrue(np.array_equal(mask,mask[:,::-1]))
+        self.assertEqual(mask[2].nonzero()[0].tolist(),[0,3,12,15])
+        self.assertTrue(np.array_equal(mask,TOOLS['split'](TOOLS['load'](self.dir/'out/cap.png'))))
+        self.assertEqual(draft.read_text().splitlines()[-16:],left)
+        with self.assertRaisesRegex(ValueError,'另一半'):
+            self.render(draft,'--mirror-half','right','--axis',7.5,0,7.5,15)
+        with self.assertRaisesRegex(ValueError,'画布'):
+            self.render(draft,'--mirror-half','left','--axis',8,0,8,15)
+        right=self.sprite('right',['.......XXX......']+['.'*16]*15)
+        self.assertEqual(self.render(right,'--mirror-half','right','--axis',7,0,7,15)['visible'],5)
+
+    def test_body_preserves_directional_shading_and_free_stem(self):
+        rows=['.'*16,'....XX....oo....','..XXooX..XoXXX..','...XXXXooXXXX...','.......Xo.......',
+              '........o.......','.........o......']+['.'*16]*9
+        leaf=self.sprite('leaf',rows)
+        options=['--require-symmetry','--axis',7.5,0,7.5,15]
+        with self.assertRaisesRegex(ValueError,'共轴'):
+            self.render(leaf,*options)
+        result=self.render(leaf,*options,'--rows',1,4)
+        self.assertEqual(result['symmetry']['unpaired_xy'],[])
+        self.assertEqual(TOOLS['load'](self.dir/'out/leaf.png').tobytes(),TOOLS['load'](leaf).tobytes())
+        rows[2]='..XXooX..XoXX...'
+        with self.assertRaisesRegex(ValueError,'共轴.*1 格'):
+            self.render(self.sprite('short',rows),*options,'--rows',1,4)
+
+    def test_ginkgo_blade_mirrors_but_curved_stem_does_not(self):
+        leaf=EX/'form/ginkgo.txt'
+        args=['--require-symmetry','--axis',7.5,0,7.5,15]
+        with self.assertRaisesRegex(ValueError,'4 格'):
+            self.render(leaf,*args)
+        report=self.render(leaf,*args,'--rows',0,9)
+        self.assertEqual(report['symmetry']['side_counts'],[48,48])
+        self.assertEqual(TOOLS['load'](leaf).tobytes(),TOOLS['load'](self.dir/'out/ginkgo.png').tobytes())
+
+    def test_outline_and_full_silhouette_are_separate(self):
+        tile=EX/'materials/finish_shape.txt'
+        with self.assertRaisesRegex(ValueError,'4 格'):
+            self.render(tile,'--require-symmetry')
+        result=self.render(tile,'--require-outline','--axis',7.5,0,7.5,15)
+        self.assertEqual(result['outline']['unpaired_xy'],[])
+        self.assertEqual(len(result['axis']['unpaired_xy']),4)
+        broken=self.sprite('slot',['.XXXX.XXXXXXXXX.']*2+['.XXXXXXXXXXXXXX.']*5+['.'*16]*9)
+        with self.assertRaisesRegex(ValueError,'共轴.*2 格'):
+            self.render(broken,'--require-outline','--axis',7.5,0,7.5,15)
 
     def test_parallel_and_bent_edges(self):
         mask=np.zeros((16,16),dtype=bool)

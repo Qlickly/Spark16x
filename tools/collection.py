@@ -5,6 +5,7 @@ from zipfile import ZipFile, BadZipFile
 import argparse
 import json
 import re
+from functools import cache
 import runpy
 import sys
 from hashlib import sha256, sha512
@@ -161,8 +162,32 @@ def motion_hash(frames,steps,interpolate):
     return sha256(b''.join(map(rgba_bytes,frames))+json.dumps([steps,interpolate],separators=(',',':')).encode()).hexdigest()
 
 
+vocabulary = runpy.run_path(str(ROOT/'tools'/'subjects.py'))
+
+
+@cache
 def routes():
-    return json.loads(INDEX.with_name('routes.json').read_text(encoding='utf-8'))
+    table = json.loads(INDEX.with_name('routes.json').read_bytes())
+    # Retain the original course assignments. New names use the groups from their card.
+    known = {term.casefold() for terms, _, _ in table['外形'] for term in terms.split()}
+    materials = {t for terms, _, _ in table['材质'] for t in terms.split()}
+    def composite(word):
+        # Detailed cards should not swallow an existing shape, material or separate feature.
+        if word in ('鲸鱼','茶壶','八音盒'):
+            return True  # Keep the existing fish, pot and box analogies for compound designs.
+        if '造型的' in word or word.endswith('宝石戒指') or word.startswith(('双耳','三足')) and word.endswith('香炉'):
+            return True
+        base = re.sub(r'^(?:手摇|折叠)(?:式)?', '', word)
+        return base in known or any(word[:i] in materials and word[i:] in known for i in range(1, len(word)))
+    for name, card in vocabulary['subjects']().items():
+        if 'groups' not in card:
+            continue
+        terms = [word for word in [name,*card['aliases']] if not word.isascii()
+                 and not any(c.isspace() for c in word) and word.casefold() not in known
+                 and not composite(word)]
+        if terms:
+            table['外形'].append([' '.join(terms),card['groups'],card['draw']])
+    return table
 
 
 def request_text(query):
@@ -172,23 +197,77 @@ def request_text(query):
     text=re.sub(r'透明背景|透明底|背景透明|透明通道',' ',text)
     # Keep the head noun in phrases like 不带玻璃的木杯.
     text=re.sub(r'(?:不带|不含|没有|无须)([^的，,；;。！!？?\n]+)的',' ',text)
-    text=re.sub(r'(?:不要|不加|不带|不含|去掉|去除|删掉|排除|避免|禁止)'
+    text=re.sub(r'(?:不要|不加|不带|不含|不画|去掉|去除|删掉|排除|避免|禁止)'
                 r'.*?(?=[，,；;。！!？?\n]|改用|改成|换成|保留|只要|但要|$)',' ',text)
-    # Treat a material name followed by 色 as a colour cue, even inside long names.
-    return re.sub(r'(?:奶油|琥珀|象牙|珍珠|蜂蜜|巧克力|胡桃木|青铜|黄铜|古铜|铜绿|铜|黄金|金|白银|银|铁|木|青瓷|翡翠|玫瑰金|玫瑰)色',' ',text)
+    # Keep orange as a filename or fruit name, but skip it as an English color adjective.
+    def orange_as_color(match):
+        # New multiword aliases (e.g. orange juice) take precedence over color adjectives.
+        noun = vocabulary['matcher']().match(text, match.start())
+        return match[0] if noun and noun.end() > match.end() else ' '
+    text = re.sub(r'(?<![a-z0-9_])orange(?=\s+(?!(?:and|or)\b)[a-z])', orange_as_color, text)
+    text = re.sub(r'(?:苹果绿|柠檬黄|樱桃红|草莓红)(?:色|(?=的))', ' ', text)
+    # Keep a named object like 金色票券 intact, but drop the color alone in 金色折扇.
+    def color_or_name(match):
+        if match[0] in vocabulary['lookup']():
+            return match[0]
+        return ' '
+    text = color_terms().sub(color_or_name, text)
+    # Only remove size words when a recognizable object follows the modifiers.
+    return size_prefixes().sub(' ', text)
 
+
+@cache
+def size_prefixes():
+    def choices(words):
+        return '|'.join(re.escape(w) for w in sorted(words, key=len, reverse=True))
+    nouns = {t for terms,_,_ in routes()['外形'] for t in terms.split()}
+    nouns.update(vocabulary['lookup']())
+    materials = {t for terms,_,_ in routes()['材质'] for t in terms.split()}
+    modifier = r'(?:[深浅亮暗]?[红橙黄绿青蓝紫黑白灰粉棕]色|' + choices(materials) + r')的?\s*'
+    part = r'(?:喇叭口|扩口|吹嘴|阀键|活塞|管身|管口|铜管|按键)'
+    return re.compile(r'[大小]号的?\s*(?=(?:' + modifier + r'){0,3}(?!' + part + r')(?:' + choices(nouns) + r'))')
+
+
+@cache
+def color_terms():
+    words = set('奶油 琥珀 象牙 珍珠 蜂蜜 巧克力 胡桃木 青铜 黄铜 古铜 铜绿 铜 黄金 金 白银 银 铁 木 青瓷 翡翠 玫瑰金 玫瑰'.split())
+    names = [word for word in vocabulary['lookup']() if not word.isascii()]
+    colors = {word+'色' for word in [*words,*names]}
+    colors.update(word for word in names if '色' in word)
+    return re.compile('|'.join(re.escape(word) for word in sorted(colors,key=len,reverse=True)))
+
+
+def subject_hints(text, all_matches):
+    hits = {}
+    for _, _, name, card in vocabulary['matches'](text.replace('珍珠母', ' ')):
+        hits.setdefault(name, {'名称':name,'辨别':card['cue'],'复查':card['keep']})
+        if not all_matches and len(hits) == 2:
+            break
+    return list(hits.values())
 
 def suggest(catalog, query, *, all_matches=False):
     """Match by position so a longer phrase only hides words inside that phrase."""
     text=request_text(query)
     result={}
     for facet,rows in routes().items():
+        # Exclude only the accidental syllables inside a name. Keep later explicit materials.
+        field_text = text
+        if facet == '外形':
+            field_text = re.sub(r'珍珠母|[红绿蓝]宝石(?=戒指)', ' ', text)
+        elif facet == '材质':
+            field_text = re.sub(r'银杏|木星|龟背竹|南天竹|雪地网鞋|珍珠(?=奶茶)', ' ', text)
+        elif facet == '功能':
+            field_text = re.sub(r'灯笼果|喇叭口觚', ' ', text)
         candidates=[]
         for row,(terms,groups,action) in enumerate(rows):
             for term in terms.split():
                 word=term.casefold()
-                if word not in text:continue
-                for match in re.finditer(re.escape(word),text):
+                if word not in field_text:continue
+                # Preserve productive shape and material suffixes (陶碗, 铜壶, 巡游券).
+                pattern = vocabulary['term_pattern'](word) if word.isascii() or (
+                    facet == '外形' and word in vocabulary['lookup']() and word != '碗'
+                ) else re.escape(word)
+                for match in re.finditer(pattern,field_text):
                     candidates.append((match.start(),match.end(),term,row))
         candidates.sort(key=lambda hit:(-len(hit[2]),hit[0]))
         spans=[];seen=set();hits=[]
@@ -202,6 +281,9 @@ def suggest(catalog, query, *, all_matches=False):
             hits.append({'命中':term,'组':groups.split(),'画法':action})
             if not all_matches and len(hits)==2:break
         result[facet]=hits
+    hints = subject_hints(text, all_matches)
+    if hints:
+        result['题材提示'] = hints
     named=[k for k,g in catalog['groups'].items() if text in (k,g['title'].casefold())]
     if named:result['同名组']=named
     if not any(result.values()):

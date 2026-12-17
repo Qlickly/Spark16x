@@ -1,0 +1,29 @@
+N = #22324C
+S = #485974
+B = #73849D
+M = #A1C0D2
+L = #FFE6A8
+Y = #FFC553
+R = #AB263E
+D = #641735
+C = #E63740
+H = #FF6A61
+P = #FFA787
+U = #395287
+---
+................
+........DRR.....
+......RHHHCCR...
+.....RHHPCCCCR..
+.....CHHCCCCCR..
+....RHHCCCCCCCR.
+....RCCCCCCCCCR.
+.....RCCCCCCCRD.
+.....NRCCCCCRD..
+....BYLNRCCCRD..
+...MBUNNRRRDD...
+..MBUUN..DD.....
+...BSN..........
+....N...........
+................
+................

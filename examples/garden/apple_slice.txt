@@ -1,0 +1,27 @@
+k = #4A1F31
+d = #A82238
+r = #E6462C
+b = #E69440
+f = #FDD075
+h = #FFF3BF
+s = #654324
+l = #386035
+g = #72A533
+z = #B3DA49
+---
+.........s......
+...lggl.ss......
+....lzgss.......
+....drrssdrd....
+..rfffrbbrfffr..
+.rfhhhhhhhhhhfr.
+.rhhhhhhhhhhhfr.
+.rhhhffhhffhhfr.
+.rhhhfkhhkfhhfr.
+.rhhfkkhhkkhffd.
+..rhhffhhffhfd..
+..rhfhhhhhhffd..
+...drffffffrd...
+....krd..krk....
+................
+................

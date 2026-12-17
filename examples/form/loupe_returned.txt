@@ -1,0 +1,29 @@
+n = #28314F
+s = #495676
+b = #7489A4
+m = #AAC6CC
+i = #D8EEDD
+h = #FFF7DE
+t = #53DAE6
+e = #57273E
+f = #803D32
+g = #BE6331
+o = #EC8936
+y = #FFC352
+---
+.........nbn....
+.......sbmiibs..
+......bih...mbn.
+......ht.....sn.
+.....th.......bs
+.....bm.......bs
+.....sb.......bs
+......sb.....bs.
+....gymmb...sbs.
+...gyogsbmbbss..
+..gyoggf.sbs....
+.gyoogfe........
+.gyoofe.........
+.ggffe..........
+.ffee...........
+................

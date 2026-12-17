@@ -1,0 +1,26 @@
+k = #654353
+d = #946454
+m = #C98F6C
+p = #EEBB89
+a = #FFDFAB
+c = #FFF1D2
+w = #FFFFF6
+v = #C6CADC
+t = #9398BE
+---
+................
+......dddd......
+....dmacccmd....
+...mawwwwwwcd...
+..mawappaaacvd..
+..awppaccccpvt..
+.dwapddapddcctk.
+.maad..cd..avtk.
+.paad..cd..avtk.
+.pcapwwcvwwcvdk.
+..paccaaaacvtd..
+..mpvvvvvvtcdk..
+...dmtvvvvtmk...
+....kdmppmdk....
+......kkkk......
+................

@@ -15,6 +15,8 @@ FOUR = ndimage.generate_binary_structure(2, 1)
 EIGHT = np.ones((3, 3), bool)
 GRID = Path(__file__).resolve().parent.parent.parent / 'pixel-art' / 'tools' / 'grid.py'
 form_tools = runpy.run_path(str(Path(__file__).with_name('form.py')))
+dial_tools = runpy.run_path(str(Path(__file__).with_name('dial.py')))
+inspect_dial = dial_tools['inspect_dial']
 
 
 def source(text, crosscheck=False):
@@ -92,6 +94,82 @@ def check_region(original, draft, area, bg=None):
     return {'allowed':int(allowed.sum()),'changed':int(changed.sum()),
             'changes':{key:points(cells) for key,cells in changes.items()}}
 
+def check_aperture(mask, mode, rim=1):
+    """Measure negative space against the object's own bounds, including cut-throughs at canvas edges."""
+    if mode not in ('center','pair','left','right') or type(rim) is not int or not 1 <= rim <= EDGE:
+        raise ValueError('请指定孔位 center/pair/left/right 和正整数壁厚')
+    if ndimage.label(mask,FOUR)[1]!=1:
+        raise ValueError('主体断开或仅角接，先连好框、桥或把手')
+    holes,count=ndimage.label(ndimage.binary_fill_holes(mask) & ~mask,FOUR)
+    if not count or (mode=='pair' and count!=2) or (mode in ('left','right') and count!=1):
+        raise ValueError(f'孔位 {mode} 检测到 {count} 个独立透孔，请核对开口与连接')
+    def center(region):
+        y,x=np.where(region)
+        return [float(x.min()+x.max())/2,float(y.min()+y.max())/2]
+    cx,cy=center(mask)
+    parts=sorted([holes==n for n in range(1,count+1)],key=lambda a:-a.sum())
+    main=parts[0];x,y=center(main)
+    if mode=='pair':
+        parts.sort(key=lambda a:center(a)[0]);left,right=parts
+        # Compare every open cell. Equal areas or equally sized boxes can still hide a shifted notch.
+        yy,xx=np.where(left)
+        if (xx.max()>=cx or np.where(right)[1].min()<=cx or left.sum()!=right.sum()
+                or not right[yy,int(2*cx)-xx].all()):
+            raise ValueError(f'双孔未沿 x={cx} 同高镜像，孔心 {center(left)} 和 {center(right)}，重查鼻桥及孔角')
+    elif mode=='center':
+        if (count>1 and parts[1].sum()==main.sum()) or [x,y]!=[cx,cy]:
+            raise ValueError(f'主孔偏心或大小并列，孔心 {[x,y]}，外框中心 {[cx,cy]}，请先分离附件')
+        yy,xx=np.where(main)
+        if not main[int(2*cy)-yy,xx].all() or not main[yy,int(2*cx)-xx].all():
+            raise ValueError('主孔台阶上下或左右未配对')
+        parts=[main]
+    elif (mode=='left' and np.where(main)[1].max()>=cx) or (mode=='right' and np.where(main)[1].min()<=cx):
+        raise ValueError(f'透孔应完整落在 {mode} 侧，检查把手方向和壶身宽度')
+    data=[]
+    for part in parts:
+        if not ndimage.binary_erosion(part,structure=np.ones((2,2),bool)).any():
+            raise ValueError('透孔内需容下完整 2×2 留白，打开挤成细缝的部位')
+        # Pad before measuring: an edge-touching outline still has a wall against the outside.
+        distance=ndimage.distance_transform_cdt(np.pad(mask | part,1),metric='taxicab')[1:-1,1:-1]-1
+        minimum=int(distance[part].min());weak=points(part & (distance==minimum))
+        if minimum<rim:
+            raise ValueError(f'孔壁最薄 {minimum} 格，要求 {rim} 格，复查孔边 {weak[:6]}')
+        data.append({'center':center(part),'area':int(part.sum()),'rim':minimum,'weakest_xy':weak})
+    return {'mode':mode,'body_center':[cx,cy],'count':count,'openings':data}
+
+
+def check_edges(im, mask, plan, min_gap=1):
+    """Preserve the order of explicitly paired light and dark cells, regardless of hue."""
+    if type(min_gap) is not int or not 1 <= min_gap <= 255:
+        raise ValueError('交界最低灰度差应在 1 到 255 之间')
+    selected = split(plan)
+    guide, value = plan.convert('L'), im.convert('L')
+    gaps = []
+    for x, y in points(selected):
+        for u, v in ((x+1, y), (x, y+1)):
+            if u >= EDGE or v >= EDGE or not selected[v, u]:
+                continue
+            pair = [[x, y], [u, v]]
+            delta = guide.getpixel((x, y)) - guide.getpixel((u, v))
+            if not delta:
+                continue
+            if not (mask[y, x] and mask[v, u]):
+                raise ValueError('内形缺失 ' + str(pair))
+            actual = value.getpixel((x, y)) - value.getpixel((u, v))
+            if actual == 0:
+                raise ValueError('内形在灰度下合并 ' + str(pair))
+            if actual * delta < 0:
+                raise ValueError('内形明暗反转 ' + str(pair))
+            gaps.append((abs(actual), pair))
+    if not gaps:
+        raise ValueError('内形图至少要有一组上下或左右相邻且灰度不同的格子')
+    minimum = min(gap for gap, _ in gaps)
+    if minimum < min_gap:
+        pair=next(pair for gap,pair in gaps if gap==minimum)
+        raise ValueError(f'关键交界灰度差 {minimum} 低于约定 {min_gap}，请拉开明暗 {pair}')
+    return {'pairs': len(gaps), 'min_gap': minimum,
+            'weakest_xy': [pair for gap, pair in gaps if gap == minimum]}
+
 def diagnostics(im, mask):
     rgb = np.asarray(im)[:, :, :3].astype(np.int32)
     y, x = np.nonzero(mask)
@@ -128,6 +206,111 @@ def mirror(mask, axis):
     return dict(side_counts=[int((distance < -1e-8).sum()), int((distance > 1e-8).sum())],
                 unpaired_xy=points(miss), signed_center_distance=round(float(distance.mean()*np.sqrt(norm)), 2))
 
+
+def diagonal_line(axis):
+    """Only integral intercepts preserve the pixel lattice under a 45-degree reflection."""
+    if (not isinstance(axis,(list,tuple)) or len(axis)!=4 or
+            any(type(v) not in (int,float) or not 0<=v<EDGE for v in axis)):
+        raise ValueError('斜轴需要画布内的两组坐标')
+    x,y,u,v=axis
+    if x==u or abs(u-x)!=abs(v-y):
+        raise ValueError('严格斜轴检查需要 45 度，其他角度用 --axis 观察')
+    slope=1 if (u-x)*(v-y)>0 else -1
+    offset=x-slope*y
+    if int(offset)!=offset:
+        raise ValueError('斜轴需经过整格中心，镜像位置出现半格')
+    return slope,int(offset)
+
+
+def diagonal_half(im,axis,side):
+    slope,offset=diagonal_line(axis)
+    yy,xx=np.nonzero(split(im))
+    dx=xx-slope*yy-offset
+    if (dx>0 if side=='left' else dx<0).any():
+        raise ValueError('斜轴另一半已有像素，按每行交点区分左右')
+    rx,ry=xx-dx,yy+slope*dx
+    if ((rx<0)|(rx>=EDGE)|(ry<0)|(ry>=EDGE)).any():
+        raise ValueError('斜向镜像超出画布，请移动轴或缩小半稿')
+    mask=np.zeros((EDGE,EDGE),bool)
+    mask[yy,xx]=mask[ry,rx]=True
+    return shape_text(mask)
+
+
+def require_diagonal(mask,axis):
+    slope,offset=diagonal_line(axis)
+    if not mask.any():raise ValueError('斜向检查需要可见主体')
+    result=mirror(mask,axis)
+    if result['unpaired_xy']:
+        raise ValueError(f"斜轴两侧有 {len(result['unpaired_xy'])} 格未配对，复查 {result['unpaired_xy'][:8]}")
+    yy,xx=np.where(mask)
+    along=xx+slope*yy
+    # Every two samples advance one pixel along both axes. Retain empty sections.
+    return dict(result,diagonal=list(axis),offset=offset,first=int(along.min()),
+                spans=np.bincount(along-along.min()).tolist())
+
+
+def require_joined(mask):
+    labels,count=ndimage.label(mask,FOUR)
+    if count!=1:
+        contacts=[]
+        for y,x in np.argwhere(mask):
+            for dx in (-1,1):
+                if y+1<EDGE and 0<=x+dx<EDGE and mask[y+1,x+dx] and labels[y,x]!=labels[y+1,x+dx]:
+                    contacts.append([[int(x),int(y)],[int(x+dx),int(y+1)]])
+        raise ValueError(f'主体分为 {count} 段，请检查断开处和仅角接的部位 {contacts[:4]}')
+    return True
+
+
+def shape_text(mask):
+    rows = [''.join('X' if cell else '.' for cell in row) for row in mask]
+    return 'X = #738292\n---\n' + '\n'.join(rows) + '\n'
+
+
+def validate_axis_x(axis_x):
+    if not 0 <= axis_x <= EDGE-1 or (2*axis_x) % 1:
+        raise ValueError('竖轴应在画布内，使用整格或半格坐标')
+
+
+def mirror_half(im, axis_x, side):
+    """Build a sprite from one authored half, retaining the original on disk."""
+    validate_axis_x(axis_x)
+    yy, xx = np.nonzero(split(im))
+    opposite = xx > axis_x if side == 'left' else xx < axis_x
+    if opposite.any():
+        raise ValueError('另一半已有像素，半稿只画指定侧和中轴')
+    target = int(2*axis_x) - xx
+    if ((target < 0) | (target >= EDGE)).any():
+        raise ValueError('镜像超出画布，请调整中轴或半稿宽度')
+    mask = np.zeros((EDGE,EDGE), dtype=bool)
+    mask[yy,xx] = mask[yy,target] = True
+    return shape_text(mask)
+
+
+def vertical_symmetry(mask, axis_x=None):
+    """Check one common center through all occupied rows, including internal openings."""
+    rows = []
+    for y, row in enumerate(mask):
+        xs = np.flatnonzero(row)
+        if xs.size:
+            rows.append([y, float(xs[0]+xs[-1])/2])
+    if not rows:
+        raise ValueError('共轴检查需要可见主体')
+    if axis_x is None:
+        # The most frequent row midpoint is a diagnostic anchor, not a tolerance.
+        centers = [center for _,center in rows]
+        axis_x = max(centers, key=centers.count)
+    validate_axis_x(axis_x)
+    mirrored = mirror(mask, (axis_x,0,axis_x,EDGE-1))
+    return dict(axis_x=axis_x, offset_rows=[r for r in rows if r[1]!=axis_x], **mirrored)
+
+
+def require_symmetry(mask, axis_x=None):
+    result = vertical_symmetry(mask, axis_x)
+    misses = result['unpaired_xy']
+    if misses:
+        raise ValueError(f"共轴检查失败，竖轴 x={result['axis_x']}，{len(misses)} 格未配对，"
+                         f"偏移行与中点 {result['offset_rows']}，未配对坐标 {misses[:8]}")
+    return result
 
 def rails(mask, config):
     start, end, dx, dy = config
@@ -185,9 +368,20 @@ def main(argv=None):
     cli.add_argument('--bg',help='RGB background in RRGGBB')
     cli.add_argument('--body',type=Path,help='structural mask without effects and accessories')
     cli.add_argument('--axis',nargs=4,type=float,metavar=('X1','Y1','X2','Y2'))
+    cli.add_argument('--require-symmetry',action='store_true',help='严格复查正视竖轴两侧的轮廓和内孔，偏移时停止导出')
+    cli.add_argument('--require-outline',action='store_true',help='只核对外轮廓和向外开放的缺口，略过封闭内孔')
+    cli.add_argument('--mirror-half',choices=('left','right'),help='用指定半稿和竖轴或严格斜轴生成单色剪影')
+    cli.add_argument('--require-diagonal',action='store_true',help='按 --axis 指定的 45 度格线严格核对镜像')
+    cli.add_argument('--joined',action='store_true',help='要求所选主体共边连通，检查断柄和仅角接的部位')
     cli.add_argument('--rails',nargs=4,type=int,metavar=('X0','X1','DX','DY'))
     cli.add_argument('--rows',nargs=2,type=int,metavar=('FIRST','LAST'))
     cli.add_argument('--lock',type=Path,help='require the exact silhouette from the accepted block-in')
+    cli.add_argument('--dial',choices=(*dial_tools['MODES'],'other'),help='正视浅盘深针：表带圆壳、双针钟面、单针秒表；异形或分层稿用 other')
+    cli.add_argument('--recenter',action='store_true',help='仅在盘形合格且针下同色时移针，另存后复检')
+    cli.add_argument('--keep-edges',type=Path,help='用局部分区稿保留指定相邻格的明暗方向')
+    cli.add_argument('--min-gap',type=int,help='关键交界需要保留的最小灰度差，与 --keep-edges 一起使用')
+    cli.add_argument('--aperture',choices=('pair','center','left','right'),help='分查镜像双孔、居中主孔或单侧把孔')
+    cli.add_argument('--rim',type=int,help='配合 --aperture 指定孔壁最薄格数')
     cli.add_argument('--edit-only',type=Path,nargs=2,metavar=('ORIGINAL','MASK'),
                      help='只允许改动掩码的前景，逐格核对其余部分与原稿一致')
     cli.add_argument('--max-colors',type=int)
@@ -199,6 +393,23 @@ def main(argv=None):
     if args.bg and not re.fullmatch('[0-9a-fA-F]{6}',args.bg):
         raise ValueError('--bg 需要 6 位十六进制色值')
     bg=ImageColor.getrgb('#'+args.bg) if args.bg else None
+    if args.mirror_half:
+        if not args.axis or args.body or args.rows or args.bg or args.edit_only:
+            raise ValueError('--mirror-half 需要单独的透明半稿和明确的 --axis')
+        if not args.require_diagonal:args.require_symmetry = True
+    if args.require_outline and args.require_symmetry:
+        raise ValueError('外缘和完整剪影检查请择一使用')
+    if args.min_gap is not None and not args.keep_edges:raise ValueError('--min-gap 需要 --keep-edges')
+    if args.rim is not None and not args.aperture:raise ValueError('--rim 需要 --aperture')
+    if args.aperture and args.kind=='tile':raise ValueError('孔位复查用于独立物品')
+    if args.require_diagonal:
+        if args.require_symmetry or args.require_outline or args.spine:
+            raise ValueError('严格斜轴与竖轴、外缘、截面请分开使用')
+        diagonal_line(args.axis)
+    if args.joined and args.kind=='tile':raise ValueError('平铺模式请去掉 --joined，改查接缝')
+    if args.require_symmetry or args.require_outline:
+        if args.kind=='tile' or args.spine or (args.axis and (args.axis[0]!=args.axis[2] or args.axis[1]==args.axis[3] or not np.isfinite(args.axis).all())):
+            raise ValueError('严格镜像检查仅用于正视物品的竖轴，斜轴请用 --axis 单独诊断')
     if args.spine is not None and args.axis is not None:
         raise ValueError('主轴截面用 --spine，对称检查用 --axis 配合 --form')
     if args.spine is not None:
@@ -210,8 +421,23 @@ def main(argv=None):
     if args.crosscheck_grid and args.input.suffix.lower()!='.txt':
         raise ValueError('--crosscheck-grid 需要点阵源稿')
     im=load(args.input,args.crosscheck_grid)
+    if args.mirror_half:
+        half_text = (diagonal_half(im,args.axis,args.mirror_half) if args.require_diagonal else
+                     mirror_half(im,args.axis[0],args.mirror_half))
+        im = source(half_text)
     # In tile mode the background is part of the pattern.
     mask=split(im, None if args.kind=='tile' else bg)
+    dial=None
+    if not args.dial and args.kind=='item' and not args.mirror_half:
+        # Recognisable draft names get the same preflight even outside a recognition round.
+        args.dial=dial_tools['mode_for'](args.input.stem)
+    if args.dial=='other':args.dial=None
+    if args.recenter and not args.dial:
+        raise ValueError('--recenter 需明确指定 --dial')
+    if args.dial and (args.kind!='item' or args.mirror_half):
+        raise ValueError('表盘检查用于完整物品稿')
+    if args.dial:
+        dial,im=inspect_dial(im,mask,args.dial,recenter=args.recenter)
     if args.edit_only:
         original,area=map(load,args.edit_only)
         local=check_region(original,im,area,None if args.kind=='tile' else bg)
@@ -229,7 +455,10 @@ def main(argv=None):
         study_image.putalpha(Image.fromarray(mask.astype(np.uint8)*255))
     record=diagnostics(im,mask)
     record.update(kind=args.kind, mode='RGB' if bg else 'RGBA', canvas=[16,16])
+    if dial:record['dial']=dial
     if args.edit_only:record['edit_only']=local
+    if args.keep_edges:
+        record['edges'] = check_edges(im,mask,load(args.keep_edges),1 if args.min_gap is None else args.min_gap)
     record['export_colors']=len(im.convert('RGB').getcolors(256)) if bg else record['colors']
     if args.max_colors is not None and record['export_colors']>args.max_colors:
         raise ValueError('导出颜色超出本次限制')
@@ -244,6 +473,23 @@ def main(argv=None):
         body[:start]=False
         body[end+1:]=False
     if not body.any(): raise ValueError('所选区域没有可检查的主体')
+    if args.aperture:
+        if record.get('body_missing_xy'):raise ValueError('选定主体有缺格，先恢复再测孔位')
+        blocked=ndimage.binary_fill_holes(body) & ~body & mask
+        if blocked.any():raise ValueError('合稿遮住选区透孔 '+str(points(blocked)[:8]))
+        record['aperture']=check_aperture(body,args.aperture,1 if args.rim is None else args.rim)
+    if args.require_diagonal or args.joined:
+        if record.get('body_missing_xy'):raise ValueError('所选主体存在缺格 '+str(record['body_missing_xy'][:8]))
+        if args.require_diagonal:record['symmetry']=require_diagonal(body,args.axis)
+        if args.joined:record['joined']=require_joined(body)
+    if args.require_symmetry or args.require_outline:
+        if record.get('body_missing_xy'):
+            raise ValueError('主体掩码中有缺格 '+str(record['body_missing_xy'][:8]))
+        checked = ndimage.binary_fill_holes(body) if args.require_outline else body
+        result = require_symmetry(checked, args.axis[0] if args.axis else None)
+        x = result['axis_x']
+        args.axis = (x,0,x,EDGE-1)
+        record['outline' if args.require_outline else 'symmetry'] = result
     if args.axis:record['axis']=mirror(body,args.axis)
     if args.rails:record['rails']=rails(body,args.rails)
     if args.kind=='tile':
@@ -270,12 +516,37 @@ def main(argv=None):
         preview_path=args.out/(args.input.stem+'_preview.png')
         files.append(preview_path)
         record['preview_scale']=args.preview
+    if args.mirror_half:
+        shape_path = args.out/(args.input.stem+'_shape.txt')
+        files.append(shape_path)
+    if dial and 'shift' in dial:
+        # Return an editable, lossless companion even when the input was a PNG.
+        palette={}
+        symbols='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789'
+        rows=[]
+        for y in range(EDGE):
+            line=''
+            for x in range(EDGE):
+                if not mask[y,x]:line+='.';continue
+                color=im.getpixel((x,y))[:3]
+                key=len(palette)
+                line+=palette.setdefault(color,symbols[key] if key<len(symbols) else chr(0x4e00+key))
+            rows.append(line)
+        fixed_text='\n'.join([*(f'{s} = #%02X%02X%02X'%rgb for rgb,s in palette.items()),'---',*rows])+'\n'
+        restored=source(fixed_text)
+        if not np.array_equal(split(restored),mask) or not np.array_equal(np.asarray(restored)[mask],np.asarray(study_image)[mask]):
+            raise ValueError('移针后点阵回读不一致')
+        fixed_path=args.out/(args.input.stem+'_centered.txt')
+        files.append(fixed_path)
     if any(p.exists() for p in files): raise ValueError('目标已存在，请指定新的稿次目录')
     args.out.mkdir(parents=True, exist_ok=True)
     with files[0].open('xb') as f: output.save(f,format='PNG')
     with Image.open(files[0]) as saved:
         if saved.mode!=output.mode or saved.size!=output.size or saved.tobytes()!=output.tobytes():
             raise ValueError('PNG 回读不一致')
+        if dial:
+            verify,_=inspect_dial(saved.convert('RGBA'),mask,args.dial)
+            if verify['pivot']!=dial['center']:raise ValueError('导出后针轴与盘心不一致')
     with files[1].open('xb') as f: review.save(f,format='PNG')
     with files[2].open('x',encoding='utf-8') as f: json.dump(record,f,ensure_ascii=False,indent=2)
     if args.form:
@@ -283,6 +554,10 @@ def main(argv=None):
     if args.preview is not None:
         preview=output.resize((EDGE*args.preview,EDGE*args.preview),Image.Resampling.NEAREST)
         with preview_path.open('xb') as f: preview.save(f,format='PNG')
+    if args.mirror_half:
+        with shape_path.open('x',encoding='utf8') as f: f.write(half_text)
+    if dial and 'shift' in dial:
+        with fixed_path.open('x',encoding='utf8') as f:f.write(fixed_text)
     print(json.dumps(record,ensure_ascii=False))
 
 if __name__=='__main__':

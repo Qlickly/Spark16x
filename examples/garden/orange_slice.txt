@@ -1,0 +1,23 @@
+k = #8E341D
+d = #C64C14
+r = #F47916
+b = #FFAD23
+f = #FFDA67
+h = #FFF6CA
+---
+................
+.....drrrrd.....
+...rrffffffrr...
+..rfhbbhhbbhfr..
+..rfbhbhhbhrfr..
+.rfbbbhhhhrrrfr.
+.rfbbbrhhrrrrfr.
+.rhhhhhhhhhhhhr.
+.rfbbrrhhrrrrfr.
+.rfbbrhhhhrrrfr.
+.rfbbhrhhrhrdfr.
+..rfhrrhhrrhfr..
+..rfrrrhhrrrfd..
+...dffffffffd...
+.....dddddk.....
+................

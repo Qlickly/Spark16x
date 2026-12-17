@@ -1,0 +1,20 @@
+d = #303344
+m = #878999
+l = #F9EBCC
+---
+................
+.....ddddd......
+...dlllllmmd..l.
+..mlmmmmmmdllm..
+.ldmlmmddlllmd..
+...dmmmllddlmmd.
+....lllmmdlmmlm.
+...mddlmmlmmlmmd
+......mdlmmdlmmd
+.......lmmdlmdmd
+......lmdmlmdmmd
+.l...lm..mlmdmmd
+lm..lm...mmddmd.
+ml.lm....m.mmdd.
+.mmd........md..
+............m...

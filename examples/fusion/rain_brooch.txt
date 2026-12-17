@@ -1,0 +1,33 @@
+k = #372438
+r = #984530
+g = #E78B36
+o = #FFCB60
+h = #FFF4A8
+i = #FFFDE7
+m = #869AB0
+l = #CFEBF2
+d = #112650
+n = #224F98
+b = #116DCF
+t = #04AFE9
+a = #56EBFA
+s = #739CCE
+c = #BFE6FD
+w = #FFFFFF
+---
+......dddd......
+.....dwwwcd.....
+..dddwwwwccddd..
+.dwwwwwwccccwwd.
+.dwcccccsccsscd.
+..ddnnnddnnndd..
+.......tb.......
+......dabd......
+.kkk.dwatbd.kkk.
+khohdwattbndgook
+o..godatbndog..g
+g..gkrddddrkg..g
+ko.g........g.gk
+.kohillllllmogk.
+..kkkkkkkkkkkk..
+................

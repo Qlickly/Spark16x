@@ -1,0 +1,24 @@
+k = #2B2039
+d = #603543
+s = #A85539
+g = #D98136
+o = #F6B745
+h = #FFEA87
+w = #FFFFF0
+---
+................
+................
+...sohhhhhhgs...
+..ghwwwhhooosd..
+..hw........os..
+..ho........gd..
+..og........gd..
+..ghhhhhhhoogs..
+..dsggggggggsd..
+..oh........os..
+..og........gd..
+..gs........gd..
+..shhooooghgsd..
+...dddddddddk...
+................
+................

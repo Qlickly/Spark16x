@@ -1,0 +1,28 @@
+n = #28314F
+h = #FFF7DE
+e = #57273E
+r = #AB293D
+c = #E54440
+p = #FB7581
+f = #803D32
+g = #BE6331
+o = #EC8936
+y = #FFC352
+l = #FFE69E
+---
+.........ere....
+.......rcocccr..
+......coppccccr.
+......cpccccccr.
+.....ropccccccre
+.....rccccccccre
+.....rcccccccrre
+.....rcccccrren.
+....gylhrcrrren.
+...gyygffrrenn..
+.ggyyogfeenn....
+.gyyooff........
+.gyyoof.........
+.gyggf..........
+..gffe..........
+................
